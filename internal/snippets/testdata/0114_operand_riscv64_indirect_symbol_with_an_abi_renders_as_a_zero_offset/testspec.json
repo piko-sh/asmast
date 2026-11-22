@@ -1,0 +1,5 @@
+{
+	"description": "An indirect symbol with an ABI selector and a base register renders as a zero offset on riscv64.",
+	"goarch": "riscv64",
+	"origin": "differential fuzzer, riscv64 seed 16863"
+}

@@ -1,0 +1,5 @@
+{
+	"description": "TEXT flags written as an immediate such as $4 are reported as not an integer constant.",
+	"goarch": "arm64",
+	"origin": "differential fuzzer, arm64 seed 3103045"
+}

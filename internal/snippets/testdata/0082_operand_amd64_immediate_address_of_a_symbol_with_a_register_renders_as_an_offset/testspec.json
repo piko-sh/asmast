@@ -1,0 +1,5 @@
+{
+	"description": "An immediate address of a symbol with a base register renders as the plain offset the Go assembler prints.",
+	"goarch": "amd64",
+	"origin": "differential fuzzer, amd64 seed 17655"
+}

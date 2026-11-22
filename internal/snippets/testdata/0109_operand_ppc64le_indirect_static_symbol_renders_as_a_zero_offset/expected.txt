@@ -1,0 +1,10 @@
+diagnostics:
+L2 error parse: invalid ':' in operand
+statements:
+L1 label1:
+L2 	VCMPEQUBCC	*x<>(R1)
+  operand 0: *x(R1)
+tokens:
+L1 "label1" ":"
+L2 "VCMPEQUBCC" "*" "x" "<" ">" "(" "R1" ")" ":" "V12" ":" "$" "18446744073709551616"
+L3 "RET"

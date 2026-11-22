@@ -1,0 +1,5 @@
+{
+	"description": "An empty function returns without allocating a stack frame.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

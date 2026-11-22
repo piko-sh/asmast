@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	FMSUBS	F(32)
+  operand 0: ?
+L1 	V2
+L2 	RET
+tokens:
+L1 "FMSUBS" "F" "(" "32" ")" ":" "[" "Z0" "." "S" "-" "Z3" "." "S" "]" ":" "V2"
+L2 "RET"

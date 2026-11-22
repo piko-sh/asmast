@@ -1,0 +1,39 @@
+diagnostics:
+statements:
+L3 TEXT	·At(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.At(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVQ	base+0(FP), BX
+  operand 0: base(FP)
+  operand 1: BX
+L5 	MOVQ	index+8(FP), CX
+  operand 0: index+8(FP)
+  operand 1: CX
+L6 	MOVQ	(BX)(CX*8), AX
+  operand 0: (BX)(CX*8)
+  operand 1: AX
+L7 	MOVQ	AX, ret+16(FP)
+  operand 0: AX
+  operand 1: ret+16(FP)
+L8 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·At" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVQ" "base" "+" "0" "(" "FP" ")" "," "BX"
+L5 "MOVQ" "index" "+" "8" "(" "FP" ")" "," "CX"
+L6 "MOVQ" "(" "BX" ")" "(" "CX" "*" "8" ")" "," "AX"
+L7 "MOVQ" "AX" "," "ret" "+" "16" "(" "FP" ")"
+L8 "RET"

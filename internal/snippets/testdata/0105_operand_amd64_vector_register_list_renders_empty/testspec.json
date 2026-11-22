@@ -1,0 +1,5 @@
+{
+	"description": "A list of vector registers renders empty on amd64.",
+	"goarch": "amd64",
+	"origin": "differential fuzzer, amd64 seed 263939"
+}

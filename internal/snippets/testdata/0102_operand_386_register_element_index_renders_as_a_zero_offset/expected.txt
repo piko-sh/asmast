@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	RORB	P1.S[3]
+  operand 0: P1(3)
+tokens:
+L1 "RORB" "P1" "." "S" "[" "3" "]" ":" "K7" ":" "(" "X31" "+" "DL" ")"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

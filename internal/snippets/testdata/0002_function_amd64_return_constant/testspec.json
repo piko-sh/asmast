@@ -1,0 +1,5 @@
+{
+	"description": "A function writes a constant directly to its result slot.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

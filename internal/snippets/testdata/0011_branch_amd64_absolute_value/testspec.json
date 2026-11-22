@@ -1,0 +1,5 @@
+{
+	"description": "A forward branch skips negation for nonnegative inputs.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

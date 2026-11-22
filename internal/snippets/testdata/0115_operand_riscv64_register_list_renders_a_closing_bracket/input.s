@@ -1,0 +1,2 @@
+	VNOTV [FA3, X20]:48(F18)(FT1*1):X19
+GLOBL ·table(SB), RODATA, $8

@@ -1,0 +1,5 @@
+{
+	"description": "A register rotated by a special register renders with the Go assembler's register numbers.",
+	"goarch": "arm",
+	"origin": "differential fuzzer, arm seed 144"
+}

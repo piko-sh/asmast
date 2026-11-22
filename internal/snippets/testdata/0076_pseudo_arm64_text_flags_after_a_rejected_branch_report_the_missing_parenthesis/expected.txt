@@ -1,0 +1,20 @@
+diagnostics:
+L1 error parse: invalid register for shift operation
+L2 error pseudo: expected '(', found |
+statements:
+L1 	BCS	P15, ICV_RPR_EL1>>40, X2.Z
+  operand 0: P15
+  operand 1: ?
+  operand 2: X2(EOF)
+L2 TEXT	·f1(SB), NOSPLIT|NOFRAME, $0
+  operand 0: example.com/snippet.f1(SB)
+  operand 1: ?
+  operand 2: $0
+L3 GLOBL	·table(SB), RODATA, $8
+  operand 0: example.com/snippet.table(SB)
+  operand 1: 0
+  operand 2: $8
+tokens:
+L1 "BCS" "P15" "," "ICV_RPR_EL1" ">>" "40" "," "X2" "." "Z"
+L2 "TEXT" "·f1" "(" "SB" ")" "," "NOSPLIT" "|" "NOFRAME" "," "$" "0"
+L3 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

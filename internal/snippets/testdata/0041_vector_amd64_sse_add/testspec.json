@@ -1,0 +1,5 @@
+{
+	"description": "SSE2 adds four pairs of 32-bit integers in XMM registers.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

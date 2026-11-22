@@ -1,0 +1,5 @@
+{
+	"description": "An If block with an Else arm chooses one of two integer results.",
+	"goarch": "wasm",
+	"origin": "handwritten"
+}

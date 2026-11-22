@@ -1,0 +1,10 @@
+diagnostics:
+L2 error parse: expected '(', found EOF
+statements:
+L2 	SLTIU	ZERO
+  operand 0: ?
+L3 	RET
+tokens:
+L1 "#"
+L2 "SLTIU"
+L3 "ZERO" "RET"

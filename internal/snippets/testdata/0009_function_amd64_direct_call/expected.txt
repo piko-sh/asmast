@@ -1,0 +1,33 @@
+diagnostics:
+statements:
+L3 TEXT	·Run(SB), NOSPLIT, $0-0
+  operand 0: example.com/snippet.Run(SB)
+  operand 1: 4
+  operand 2: $0-0
+L4 	CALL	·Hook(SB)
+  operand 0: example.com/snippet.Hook(SB)
+L5 	RET
+L7 TEXT	·Hook(SB), NOSPLIT, $0-0
+  operand 0: example.com/snippet.Hook(SB)
+  operand 1: 4
+  operand 2: $0-0
+L8 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Run" "(" "SB" ")" "," "4" "," "$" "0" "-" "0"
+L4 "CALL" "·Hook" "(" "SB" ")"
+L5 "RET"
+L7 "TEXT" "·Hook" "(" "SB" ")" "," "4" "," "$" "0" "-" "0"
+L8 "RET"

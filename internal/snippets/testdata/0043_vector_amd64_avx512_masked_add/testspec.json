@@ -1,0 +1,5 @@
+{
+	"description": "An AVX-512 mask selects which lanes of the first vector receive the sum.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

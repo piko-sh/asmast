@@ -1,0 +1,5 @@
+{
+	"description": "Scalar floating-point instructions add two double-precision numbers.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

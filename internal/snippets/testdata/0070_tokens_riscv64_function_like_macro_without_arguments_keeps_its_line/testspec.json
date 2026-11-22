@@ -1,0 +1,5 @@
+{
+	"description": "A function-like macro name used without arguments is passed through as a plain identifier on its own line.",
+	"goarch": "riscv64",
+	"origin": "differential fuzzer, riscv64 seed 270322"
+}

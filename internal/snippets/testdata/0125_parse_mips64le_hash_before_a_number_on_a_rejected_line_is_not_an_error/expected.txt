@@ -1,0 +1,5 @@
+diagnostics:
+L1 error parse: expected identifier, found "123"
+statements:
+tokens:
+L1 "123" ")" "%"

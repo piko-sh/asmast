@@ -1,0 +1,16 @@
+diagnostics:
+L2 error parse: invalid ':' in operand
+L3 error pseudo: illegal or missing addressing mode for symbol RODATA
+statements:
+L1 label3:
+L2 	VLSEG4E16V	[R0,R2-R4,g]
+  operand 0: ?
+L2 	X5
+L3 GLOBL	·table(SB), RODATA, $8
+  operand 0: example.com/snippet.table(SB)
+  operand 1: ?
+  operand 2: $8
+tokens:
+L1 "label3" ":"
+L2 "VLSEG4E16V" "[" "R0" "," "R2" "-" "R4" "," "g" "]" ":" "TP" ":" "X5" "->" "29"
+L3 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

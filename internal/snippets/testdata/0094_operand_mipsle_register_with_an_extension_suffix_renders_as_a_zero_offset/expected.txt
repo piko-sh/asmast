@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	MOVDV	V31.SXTX
+  operand 0: V31(EOF)
+L1 	R5
+L2 	RET
+tokens:
+L1 "MOVDV" "V31" "." "SXTX" ":" "\"s\"" "/" "+" ":" "R5" ">>" "61"
+L2 "RET"

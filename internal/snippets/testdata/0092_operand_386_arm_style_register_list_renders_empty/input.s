@@ -1,0 +1,2 @@
+	KANDD [R0,R2-R4,g]:Y18:AX
+	RET

@@ -1,0 +1,55 @@
+diagnostics:
+statements:
+L3 TEXT	·MaskedAdd(SB), NOSPLIT, $0-26
+  operand 0: example.com/snippet.MaskedAdd(SB)
+  operand 1: 4
+  operand 2: $0-26
+L4 	MOVQ	dst+0(FP), DI
+  operand 0: dst(FP)
+  operand 1: DI
+L5 	MOVQ	a+8(FP), SI
+  operand 0: a+8(FP)
+  operand 1: SI
+L6 	MOVQ	b+16(FP), DX
+  operand 0: b+16(FP)
+  operand 1: DX
+L7 	KMOVW	mask+24(FP), K1
+  operand 0: mask+24(FP)
+  operand 1: K1
+L8 	VMOVDQU32	(SI), Z0
+  operand 0: (SI)
+  operand 1: Z0
+L9 	VPADDD	(DX), Z0, K1, Z0
+  operand 0: (DX)
+  operand 1: Z0
+  operand 2: K1
+  operand 3: Z0
+L10 	VMOVDQU32	Z0, (DI)
+  operand 0: Z0
+  operand 1: (DI)
+L11 	VZEROUPPER
+L12 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·MaskedAdd" "(" "SB" ")" "," "4" "," "$" "0" "-" "26"
+L4 "MOVQ" "dst" "+" "0" "(" "FP" ")" "," "DI"
+L5 "MOVQ" "a" "+" "8" "(" "FP" ")" "," "SI"
+L6 "MOVQ" "b" "+" "16" "(" "FP" ")" "," "DX"
+L7 "KMOVW" "mask" "+" "24" "(" "FP" ")" "," "K1"
+L8 "VMOVDQU32" "(" "SI" ")" "," "Z0"
+L9 "VPADDD" "(" "DX" ")" "," "Z0" "," "K1" "," "Z0"
+L10 "VMOVDQU32" "Z0" "," "(" "DI" ")"
+L11 "VZEROUPPER"
+L12 "RET"

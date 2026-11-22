@@ -1,0 +1,6 @@
+diagnostics:
+L4 error parse: expected identifier, found "LONG"
+statements:
+tokens:
+L1 "#"
+L4 "LONG" "RET"

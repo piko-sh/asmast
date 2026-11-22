@@ -1,0 +1,5 @@
+{
+	"description": "A vector register range in brackets renders as a closing bracket on mipsle.",
+	"goarch": "mipsle",
+	"origin": "differential fuzzer, mipsle seed 389"
+}

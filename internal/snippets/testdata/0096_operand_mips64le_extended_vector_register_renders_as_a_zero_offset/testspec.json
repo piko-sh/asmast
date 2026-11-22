@@ -1,0 +1,5 @@
+{
+	"description": "An extended vector register with a shift renders as a zero offset on mips64le.",
+	"goarch": "mips64le",
+	"origin": "differential fuzzer, mips64le seed 578"
+}

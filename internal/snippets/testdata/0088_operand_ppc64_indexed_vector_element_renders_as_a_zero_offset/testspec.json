@@ -1,0 +1,5 @@
+{
+	"description": "An indexed vector element renders as a zero offset on ppc64, as the Go assembler prints it.",
+	"goarch": "ppc64",
+	"origin": "differential fuzzer, ppc64 seed 193954"
+}

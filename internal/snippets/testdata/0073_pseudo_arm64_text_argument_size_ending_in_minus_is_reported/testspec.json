@@ -1,0 +1,5 @@
+{
+	"description": "A TEXT argument size ending in '-' is reported as not of the form -integer.",
+	"goarch": "arm64",
+	"origin": "differential fuzzer, arm64 seed 3091550"
+}

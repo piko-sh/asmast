@@ -1,0 +1,34 @@
+diagnostics:
+statements:
+L7 TEXT	·SwapBytes(SB), NOSPLIT, $0-16
+  operand 0: example.com/snippet.SwapBytes(SB)
+  operand 1: 4
+  operand 2: $0-16
+L8 	MOVQ	SWAP(x+0(FP), AX), SWAP(x+0(FP), AX)
+  operand 0: x(FP)
+  operand 1: AX
+L8 	BSWAPQ	SWAP(x+0(FP), AX)
+  operand 0: AX
+L9 	MOVQ	AX, ret+8(FP)
+  operand 0: AX
+  operand 1: ret+8(FP)
+L10 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "#"
+L7 "TEXT" "·SwapBytes" "(" "SB" ")" "," "4" "," "$" "0" "-" "16"
+L8 "MOVQ" "x" "+" "0" "(" "FP" ")" "," "AX" ";" "BSWAPQ" "AX"
+L9 "MOVQ" "AX" "," "ret" "+" "8" "(" "FP" ")"
+L10 "RET"

@@ -1,0 +1,9 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	F64x2Splat	*·x(R1)
+  operand 0: *example.com/snippet.x(R1)
+L1 V4:
+tokens:
+L1 "F64x2Splat" "*" "·x" "(" "R1" ")" ":" "X2" "." "M" ":" "V4" ":" "$" "F9"
+L2 "RET"

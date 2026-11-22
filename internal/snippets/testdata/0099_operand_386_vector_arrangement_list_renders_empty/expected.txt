@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	PBLENDW	[V1.S4,V2.S4]
+  operand 0: ?
+tokens:
+L1 "PBLENDW" "[" "V1" "." "S4" "," "V2" "." "S4" "]" ":" "P1" "." "B16" "[" "9" "]" ":" "$" "(" "-" "1152921573326323713" "<<" "4" ")" ":" "(" "X13" "," "CR14" ")"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

@@ -1,0 +1,2 @@
+	VNCLIPWI *·f<ABIInternal>(R1):SIREG3:FT7:(T5)(X6*3)
+GLOBL ·table(SB), RODATA, $8

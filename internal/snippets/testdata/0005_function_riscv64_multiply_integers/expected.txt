@@ -1,0 +1,40 @@
+diagnostics:
+statements:
+L3 TEXT	·Multiply(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.Multiply(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOV	a+0(FP), X10
+  operand 0: a(FP)
+  operand 1: X10
+L5 	MOV	b+8(FP), X11
+  operand 0: b+8(FP)
+  operand 1: X11
+L6 	MUL	X10, X11, X12
+  operand 0: X10
+  operand 1: X11
+  operand 2: X12
+L7 	MOV	X12, ret+16(FP)
+  operand 0: X12
+  operand 1: ret+16(FP)
+L8 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Multiply" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOV" "a" "+" "0" "(" "FP" ")" "," "X10"
+L5 "MOV" "b" "+" "8" "(" "FP" ")" "," "X11"
+L6 "MUL" "X10" "," "X11" "," "X12"
+L7 "MOV" "X12" "," "ret" "+" "16" "(" "FP" ")"
+L8 "RET"

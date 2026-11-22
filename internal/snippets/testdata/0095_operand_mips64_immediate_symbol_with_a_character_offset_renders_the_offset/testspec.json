@@ -1,0 +1,5 @@
+{
+	"description": "An immediate symbol address with a character offset and a base register renders as the offset alone.",
+	"goarch": "mips64",
+	"origin": "differential fuzzer, mips64 seed 212538"
+}

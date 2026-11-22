@@ -1,0 +1,5 @@
+{
+	"description": "A pair of indirect accesses copies a 32-bit word between addresses.",
+	"goarch": "mips",
+	"origin": "handwritten"
+}

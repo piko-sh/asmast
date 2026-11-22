@@ -1,0 +1,5 @@
+{
+	"description": "TEXT written with register operands inside a function, followed by a real TEXT, reports exactly the errors the Go assembler does.",
+	"goarch": "mips",
+	"origin": "differential fuzzer, mips seed 5961628"
+}

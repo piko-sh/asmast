@@ -1,0 +1,5 @@
+{
+	"description": "Tokens from a macro used on the line after a #define continued with a backslash carry the line of the use, not of the definition.",
+	"goarch": "386",
+	"origin": "differential fuzzer, 386 seed 3078869"
+}

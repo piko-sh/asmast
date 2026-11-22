@@ -1,0 +1,5 @@
+{
+	"description": "A GLOBL after a branch whose target is missing or not a label still parses its RODATA flag, as the Go assembler does.",
+	"goarch": "arm64",
+	"origin": "differential fuzzer, arm64 seed 45362"
+}

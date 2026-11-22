@@ -1,0 +1,11 @@
+diagnostics:
+statements:
+L1 	BGTZ	V7
+  operand 0: V7
+L2 GLOBL	·table(SB), RODATA, $8
+  operand 0: example.com/snippet.table(SB)
+  operand 1: 0
+  operand 2: $8
+tokens:
+L1 "BGTZ" "V7"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

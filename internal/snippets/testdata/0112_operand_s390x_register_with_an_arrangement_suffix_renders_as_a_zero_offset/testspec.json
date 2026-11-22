@@ -1,0 +1,5 @@
+{
+	"description": "A register with an arrangement suffix renders as a zero offset on s390x.",
+	"goarch": "s390x",
+	"origin": "differential fuzzer, s390x seed 246900"
+}

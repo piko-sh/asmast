@@ -1,0 +1,5 @@
+{
+	"description": "A pair of NEON registers copies 32 bytes in one load and one store.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

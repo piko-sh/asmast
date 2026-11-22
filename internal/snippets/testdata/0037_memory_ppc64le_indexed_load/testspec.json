@@ -1,0 +1,5 @@
+{
+	"description": "A base register and a byte offset select a doubleword.",
+	"goarch": "ppc64le",
+	"origin": "handwritten"
+}

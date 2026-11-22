@@ -1,0 +1,19 @@
+diagnostics:
+L1 error parse: invalid register and extension combination
+L2 error pseudo: TEXT example.com/snippet.f1: argument size must be of form -integer
+statements:
+L1 	BNE	18(AMEVTYPER19_EL0)(MPIDR_EL1.UXTW<<4), AMEVCNTR14_EL0, z<>
+  operand 0: ?
+  operand 1: AMEVCNTR14_EL0
+  operand 2: 0
+L2 	TEXT	·f1(SB), 0
+  operand 0: example.com/snippet.f1(SB)
+  operand 1: 0
+L3 GLOBL	·table(SB), RODATA, $8
+  operand 0: example.com/snippet.table(SB)
+  operand 1: 0
+  operand 2: $8
+tokens:
+L1 "BNE" "18" "(" "AMEVTYPER19_EL0" ")" "(" "MPIDR_EL1" "." "UXTW" "<<" "4" ")" "," "AMEVCNTR14_EL0" "," "z" "<" ">"
+L2 "TEXT" "·f1" "(" "SB" ")" "," "0" "," "$" "8" "-"
+L3 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

@@ -1,0 +1,5 @@
+{
+	"description": "An index scaled by eight selects a 64-bit array element.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

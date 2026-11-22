@@ -1,0 +1,5 @@
+{
+	"description": "AVX2 adds eight pairs of 32-bit integers in YMM registers.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

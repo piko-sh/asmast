@@ -1,0 +1,5 @@
+{
+	"description": "A doubleword move loads a constant wider than 32 bits.",
+	"goarch": "mips64le",
+	"origin": "handwritten"
+}

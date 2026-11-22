@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	MOVWD	V1.UXTW<<4
+  operand 0: V1(4)
+tokens:
+L1 "MOVWD" "V1" "." "UXTW" "<<" "4" ":" "*" "runtime·y" ":" "(" "F15" ")" "(" "W13" "<<" "2" ")"
+L2 "RET"

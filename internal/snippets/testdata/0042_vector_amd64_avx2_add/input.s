@@ -1,0 +1,11 @@
+#include "textflag.h"
+
+TEXT ·Add8(SB), NOSPLIT, $0-24
+	MOVQ dst+0(FP), DI
+	MOVQ a+8(FP), SI
+	MOVQ b+16(FP), DX
+	VMOVDQU (SI), Y0
+	VPADDD (DX), Y0, Y1
+	VMOVDQU Y1, (DI)
+	VZEROUPPER
+	RET

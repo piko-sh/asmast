@@ -1,0 +1,5 @@
+{
+	"description": "A load and a store increment the integer at a pointer.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

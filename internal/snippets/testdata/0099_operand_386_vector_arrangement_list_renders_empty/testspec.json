@@ -1,0 +1,5 @@
+{
+	"description": "A list of vector arrangements renders empty on 386.",
+	"goarch": "386",
+	"origin": "differential fuzzer, 386 seed 21087"
+}

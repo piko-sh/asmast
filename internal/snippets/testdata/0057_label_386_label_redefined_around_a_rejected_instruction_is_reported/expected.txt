@@ -1,0 +1,17 @@
+diagnostics:
+L4 error parse: (register,register) not supported on this architecture
+L5 error resolve: label "label0" multiply defined
+statements:
+L1 label0:
+L2 	NOPW
+L3 label0:
+L4 	VPMOVMSKB	Y8, (Y9,K4)
+  operand 0: Y8
+  operand 1: ?
+L5 	RET
+tokens:
+L1 "label0" ":"
+L2 "NOPW"
+L3 "label0" ":"
+L4 "VPMOVMSKB" "Y8" "," "(" "Y9" "," "K4" ")"
+L5 "RET"

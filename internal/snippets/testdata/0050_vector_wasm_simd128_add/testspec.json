@@ -1,0 +1,5 @@
+{
+	"description": "WebAssembly SIMD adds four pairs of 32-bit lanes on the operand stack.",
+	"goarch": "wasm",
+	"origin": "handwritten"
+}

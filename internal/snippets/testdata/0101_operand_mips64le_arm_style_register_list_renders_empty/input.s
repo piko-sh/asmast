@@ -1,0 +1,2 @@
+	RFE [R0,R2-R4,g]:$16777217:10(FCR7)
+GLOBL ·table(SB), RODATA, $8

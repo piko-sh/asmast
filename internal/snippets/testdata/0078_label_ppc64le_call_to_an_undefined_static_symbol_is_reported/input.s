@@ -1,0 +1,3 @@
+	CALL $A3, VS22, z<>(SP)
+TEXT ·f1(SB), NOSPLIT|NOFRAME, $0
+	RET

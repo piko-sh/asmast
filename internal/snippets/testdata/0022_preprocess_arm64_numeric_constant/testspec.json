@@ -1,0 +1,5 @@
+{
+	"description": "A named constant supplies the byte offset of the second word.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

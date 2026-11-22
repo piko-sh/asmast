@@ -1,0 +1,5 @@
+{
+	"description": "An indexed vector element renders as a zero offset on mips, as the Go assembler prints it.",
+	"goarch": "mips",
+	"origin": "differential fuzzer, mips seed 249980"
+}

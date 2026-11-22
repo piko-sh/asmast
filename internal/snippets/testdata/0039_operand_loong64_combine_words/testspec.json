@@ -1,0 +1,5 @@
+{
+	"description": "A shift and a bitwise OR combine two unsigned words into a doubleword.",
+	"goarch": "loong64",
+	"origin": "handwritten"
+}

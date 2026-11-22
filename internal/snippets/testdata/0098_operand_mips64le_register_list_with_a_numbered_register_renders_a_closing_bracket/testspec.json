@@ -1,0 +1,5 @@
+{
+	"description": "A register list holding a numbered register renders as a closing bracket on mips64le.",
+	"goarch": "mips64le",
+	"origin": "differential fuzzer, mips64le seed 3142"
+}

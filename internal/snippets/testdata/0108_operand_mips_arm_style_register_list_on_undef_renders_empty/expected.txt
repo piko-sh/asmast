@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	UNDEF	[R0,R2-R4,g]
+  operand 0: ?
+tokens:
+L1 "UNDEF" "[" "R0" "," "R2" "-" "R4" "," "g" "]" ":" "M13" ":" "$" "45"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

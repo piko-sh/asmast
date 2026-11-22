@@ -1,0 +1,2 @@
+	UNDEF [R0,R2-R4,g]:M13:$45
+GLOBL ·table(SB), RODATA, $8

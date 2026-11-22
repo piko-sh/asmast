@@ -1,0 +1,44 @@
+diagnostics:
+statements:
+L3 DATA	mask<>+0(SB)/8, $255
+  operand 0: mask<>(SB)/8
+  operand 1: $255
+L4 GLOBL	mask<>(SB), RODATA, $8
+  operand 0: mask<>(SB)
+  operand 1: 8
+  operand 2: $8
+L6 TEXT	·LowByte(SB), NOSPLIT, $0-16
+  operand 0: example.com/snippet.LowByte(SB)
+  operand 1: 4
+  operand 2: $0-16
+L7 	MOVQ	x+0(FP), AX
+  operand 0: x(FP)
+  operand 1: AX
+L8 	ANDQ	mask<>(SB), AX
+  operand 0: mask<>(SB)
+  operand 1: AX
+L9 	MOVQ	AX, ret+8(FP)
+  operand 0: AX
+  operand 1: ret+8(FP)
+L10 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "DATA" "mask" "<" ">" "+" "0" "(" "SB" ")" "/" "8" "," "$" "255"
+L4 "GLOBL" "mask" "<" ">" "(" "SB" ")" "," "8" "," "$" "8"
+L6 "TEXT" "·LowByte" "(" "SB" ")" "," "4" "," "$" "0" "-" "16"
+L7 "MOVQ" "x" "+" "0" "(" "FP" ")" "," "AX"
+L8 "ANDQ" "mask" "<" ">" "(" "SB" ")" "," "AX"
+L9 "MOVQ" "AX" "," "ret" "+" "8" "(" "FP" ")"
+L10 "RET"

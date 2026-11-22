@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	FRINTZD	V(5)@>20
+  operand 0: V5@>20
+L1 	R
+L2 	RET
+tokens:
+L1 "FRINTZD" "V" "(" "5" ")" "@>" "20" ":" "$" "'a'" ":" "R" "(" "27" ")" ":" "X2" "." "B" "[" "1" "+" "1" "]"
+L2 "RET"

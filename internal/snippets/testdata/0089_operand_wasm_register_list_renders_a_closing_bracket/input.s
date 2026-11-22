@@ -1,0 +1,2 @@
+	I32x4Sub [F25, R5]:(F6)(V3.UXTW<<7):R1.D<<4:R9
+GLOBL ·table(SB), RODATA, $8

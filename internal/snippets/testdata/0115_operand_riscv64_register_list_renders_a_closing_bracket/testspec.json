@@ -1,0 +1,5 @@
+{
+	"description": "A register list renders as a closing bracket on riscv64.",
+	"goarch": "riscv64",
+	"origin": "differential fuzzer, riscv64 seed 3073"
+}

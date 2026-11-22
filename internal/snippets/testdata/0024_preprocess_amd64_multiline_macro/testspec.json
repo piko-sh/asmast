@@ -1,0 +1,5 @@
+{
+	"description": "A macro expands into a load and a byte swap on separate lines.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

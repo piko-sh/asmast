@@ -1,0 +1,5 @@
+{
+	"description": "A function-like macro name used without arguments inside an operand is reported as an unexpected identifier, as the Go assembler does.",
+	"goarch": "riscv64",
+	"origin": "differential fuzzer, riscv64 seed 1199675"
+}

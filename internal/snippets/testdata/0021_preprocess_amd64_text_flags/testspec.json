@@ -1,0 +1,5 @@
+{
+	"description": "The bundled textflag.h header supplies the NOSPLIT and NOFRAME flags.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

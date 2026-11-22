@@ -1,0 +1,5 @@
+{
+	"description": "An arm-style register list renders empty on mips64le.",
+	"goarch": "mips64le",
+	"origin": "differential fuzzer, mips64le seed 2739"
+}

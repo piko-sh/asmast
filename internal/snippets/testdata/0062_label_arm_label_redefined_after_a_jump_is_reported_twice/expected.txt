@@ -1,0 +1,19 @@
+diagnostics:
+L2 error parse: expected '(', found .
+L4 error resolve: label "label1" multiply defined
+L5 error resolve: label "label1" multiply defined
+statements:
+L1 label1:
+L2 	EOR	V1.Z[3]
+  operand 0: ?
+L3 label1:
+L4 	BPL	C3, F10
+  operand 0: R???3
+  operand 1: F10
+L5 	RET
+tokens:
+L1 "label1" ":"
+L2 "EOR" "V1" "." "Z" "[" "3" "]"
+L3 "label1" ":"
+L4 "BPL" "C3" "," "F10"
+L5 "RET"

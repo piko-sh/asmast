@@ -1,0 +1,9 @@
+diagnostics:
+L1 error parse: missing operand
+statements:
+L1 	TESTW.TSO	[Y24,Y8]
+  operand 0: ?
+L2 	RET
+tokens:
+L1 "TESTW" "." "TSO" "[" "Y24" "," "Y8" "]" ","
+L2 "RET"

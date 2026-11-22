@@ -1,0 +1,2 @@
+	RORB P1.S[3]:K7:(X31+DL)
+GLOBL ·table(SB), RODATA, $8

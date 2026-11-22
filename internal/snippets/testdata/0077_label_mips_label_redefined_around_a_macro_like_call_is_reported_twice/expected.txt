@@ -1,0 +1,18 @@
+diagnostics:
+L2 error parse: unrecognized instruction "TWICE"
+L4 error resolve: label "label0" multiply defined
+L5 error resolve: label "label0" multiply defined
+statements:
+L1 label0:
+L2 	TWICE
+L3 label0:
+L4 	FUNCDATA	$0, ·args(SB)
+  operand 0: $0
+  operand 1: example.com/snippet.args(SB)
+L5 	RET
+tokens:
+L1 "label0" ":"
+L2 "TWICE" "(" "NOP" ")"
+L3 "label0" ":"
+L4 "FUNCDATA" "$" "0" "," "·args" "(" "SB" ")"
+L5 "RET"

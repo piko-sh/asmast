@@ -1,0 +1,5 @@
+{
+	"description": "A 32-bit addition reads arguments at four-byte intervals.",
+	"goarch": "386",
+	"origin": "handwritten"
+}

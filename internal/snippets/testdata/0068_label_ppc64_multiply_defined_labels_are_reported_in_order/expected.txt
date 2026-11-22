@@ -1,0 +1,29 @@
+diagnostics:
+L2 error parse: ppc64 doesn't support scaled register format
+L4 error pseudo: expect two operands for DATA
+L6 error pseudo: expected '(', found -
+L8 error resolve: label "label1" multiply defined
+L9 error resolve: label "label1" multiply defined
+statements:
+L1 label0:
+L2 	XXLANDC	(V12)(SPR(4)*8), R21
+  operand 0: ?
+  operand 1: R21
+L3 label1:
+L4 	DATA
+L5 label1:
+L6 	PCALIGN	<<-
+  operand 0: ?
+L7 label0:
+L8 	CNTTZWCC
+L9 	RET
+tokens:
+L1 "label0" ":"
+L2 "XXLANDC" "(" "V12" ")" "(" "SPR" "(" "4" ")" "*" "8" ")" "," "R21"
+L3 "label1" ":"
+L4 "DATA" "1.5" "/"
+L5 "label1" ":"
+L6 "PCALIGN" "<<" "-"
+L7 "label0" ":"
+L8 "CNTTZWCC"
+L9 "RET"

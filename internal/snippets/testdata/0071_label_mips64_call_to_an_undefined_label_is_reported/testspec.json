@@ -1,0 +1,5 @@
+{
+	"description": "A CALL to a label that is never defined is reported as an undefined label.",
+	"goarch": "mips64",
+	"origin": "differential fuzzer, mips64 seed 1019"
+}

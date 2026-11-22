@@ -1,0 +1,5 @@
+{
+	"description": "A bounded byte search returns the first zero index or the buffer length.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

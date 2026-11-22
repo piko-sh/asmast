@@ -1,0 +1,17 @@
+diagnostics:
+L1 error parse: rhs of shift must be integer: R
+L2 error pseudo: TEXT: expected integer constant; found $4
+statements:
+L1 	BVC	51(AMEVCNTR01_EL0), R26->R(37), X2.UXTW[1+1]
+  operand 0: 51(AMEVCNTR01_EL0)
+  operand 1: ?
+  operand 2: X2(1)
+L2 TEXT	·f1(SB), $4, $0-8
+  operand 0: example.com/snippet.f1(SB)
+  operand 1: $4
+  operand 2: $0-8
+L3 	RET
+tokens:
+L1 "BVC" "51" "(" "AMEVCNTR01_EL0" ")" "," "R26" "->" "R" "(" "37" ")" "," "X2" "." "UXTW" "[" "1" "+" "1" "]"
+L2 "TEXT" "·f1" "(" "SB" ")" "," "$" "4" "," "$" "0" "-" "8"
+L3 "RET"

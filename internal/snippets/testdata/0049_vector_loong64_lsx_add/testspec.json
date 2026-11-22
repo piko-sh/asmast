@@ -1,0 +1,5 @@
+{
+	"description": "LSX adds four pairs of 32-bit words in vector registers.",
+	"goarch": "loong64",
+	"origin": "handwritten"
+}

@@ -1,0 +1,5 @@
+{
+	"description": "A file-local symbol stores a mask shared by instructions in the file.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

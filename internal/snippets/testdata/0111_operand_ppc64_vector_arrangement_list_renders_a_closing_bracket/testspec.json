@@ -1,0 +1,5 @@
+{
+	"description": "A list of vector arrangements renders as a closing bracket on ppc64.",
+	"goarch": "ppc64",
+	"origin": "differential fuzzer, ppc64 seed 2355"
+}

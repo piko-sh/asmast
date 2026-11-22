@@ -1,0 +1,5 @@
+{
+	"description": "A caller reserves space for an argument and a result on the stack.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

@@ -1,0 +1,5 @@
+{
+	"description": "An SVE predicate limits in-place negation to active lanes of one vector. Go 1.27 requires GOEXPERIMENT=simd to assemble SVE instructions.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

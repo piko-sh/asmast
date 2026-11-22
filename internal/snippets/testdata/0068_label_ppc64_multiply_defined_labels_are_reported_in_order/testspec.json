@@ -1,0 +1,5 @@
+{
+	"description": "Several labels defined twice are reported in the Go assembler's order.",
+	"goarch": "ppc64",
+	"origin": "differential fuzzer, ppc64 seed 1100959557"
+}

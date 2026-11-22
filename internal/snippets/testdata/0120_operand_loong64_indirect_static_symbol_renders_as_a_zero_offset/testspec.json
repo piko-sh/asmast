@@ -1,0 +1,5 @@
+{
+	"description": "An indirect static symbol with a base register renders as a zero offset on loong64.",
+	"goarch": "loong64",
+	"origin": "differential fuzzer, loong64 seed 1493"
+}

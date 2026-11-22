@@ -1,0 +1,5 @@
+{
+	"description": "An indirect PC-relative symbol renders as the symbol on loong64, as the Go assembler prints it.",
+	"goarch": "loong64",
+	"origin": "differential fuzzer, loong64 seed 11917"
+}

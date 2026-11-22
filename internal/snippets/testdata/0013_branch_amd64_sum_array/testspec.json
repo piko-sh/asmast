@@ -1,0 +1,5 @@
+{
+	"description": "A loop sums consecutive 64-bit integers and handles an empty array.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

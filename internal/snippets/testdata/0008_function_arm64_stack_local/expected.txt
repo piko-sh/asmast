@@ -1,0 +1,39 @@
+diagnostics:
+statements:
+L3 TEXT	·RoundTrip(SB), NOSPLIT, $8-16
+  operand 0: example.com/snippet.RoundTrip(SB)
+  operand 1: 4
+  operand 2: $8-16
+L4 	MOVD	x+0(FP), R0
+  operand 0: x(FP)
+  operand 1: R0
+L5 	MOVD	R0, saved-8(SP)
+  operand 0: R0
+  operand 1: saved-8(SP)
+L6 	MOVD	saved-8(SP), R1
+  operand 0: saved-8(SP)
+  operand 1: R1
+L7 	MOVD	R1, ret+8(FP)
+  operand 0: R1
+  operand 1: ret+8(FP)
+L8 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·RoundTrip" "(" "SB" ")" "," "4" "," "$" "8" "-" "16"
+L4 "MOVD" "x" "+" "0" "(" "FP" ")" "," "R0"
+L5 "MOVD" "R0" "," "saved" "-" "8" "(" "SP" ")"
+L6 "MOVD" "saved" "-" "8" "(" "SP" ")" "," "R1"
+L7 "MOVD" "R1" "," "ret" "+" "8" "(" "FP" ")"
+L8 "RET"

@@ -1,0 +1,5 @@
+{
+	"description": "PCALIGN aligns the start of a countdown loop to a 16-byte boundary.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

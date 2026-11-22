@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	ADDW	V1.W8<<8
+  operand 0: V1(8)
+tokens:
+L1 "ADDW" "V1" "." "W8" "<<" "8" ":" "$" "z" "<" ">" "(" "SP" ")" ":" "$" "~" "(" "-" "66" "*" "18014399583223809" ")"
+L2 "RET"

@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	ZSQNEG	'a'(R9)(PN1.UXTW<<2)
+  operand 0: 97(R9)(PN1.UXTW<<2)
+tokens:
+L1 "ZSQNEG" "'a'" "(" "R9" ")" "(" "PN1" "." "UXTW" "<<" "2" ")" ":" "$" "(" "18446744073709551616" "<<" "(" "-" "52" "^" "4611686293305295872" ")" ")" ":" "[" "Z0" "." "S" "-" "Z3" "." "S" "]" ":" "$" "~" "65"
+L2 "RET"

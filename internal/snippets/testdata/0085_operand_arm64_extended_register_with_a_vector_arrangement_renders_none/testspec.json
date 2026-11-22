@@ -1,0 +1,5 @@
+{
+	"description": "An extended register with a vector arrangement and a shift renders as NONE, as the Go assembler prints it.",
+	"goarch": "arm64",
+	"origin": "differential fuzzer, arm64 seed 678"
+}

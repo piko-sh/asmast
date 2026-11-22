@@ -1,0 +1,5 @@
+/asmast
+/asmast-fuzz
+*.test
+*.out
+/.parity/

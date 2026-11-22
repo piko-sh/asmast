@@ -1,0 +1,5 @@
+{
+	"description": "A '#' later on a line whose first item is rejected raises no \"'#' must be first item on line\" error, as the Go assembler does.",
+	"goarch": "mipsle",
+	"origin": "differential fuzzer, mipsle seed 439"
+}

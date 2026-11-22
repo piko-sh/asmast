@@ -1,0 +1,5 @@
+{
+	"description": "VSX computes the bitwise XOR of two 16-byte blocks.",
+	"goarch": "ppc64le",
+	"origin": "handwritten"
+}

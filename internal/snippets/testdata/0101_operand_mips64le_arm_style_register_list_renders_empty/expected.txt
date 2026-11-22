@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	RFE	[R0,R2-R4,g]
+  operand 0: ?
+tokens:
+L1 "RFE" "[" "R0" "," "R2" "-" "R4" "," "g" "]" ":" "$" "16777217" ":" "10" "(" "FCR7" ")"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

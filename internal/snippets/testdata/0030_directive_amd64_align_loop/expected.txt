@@ -1,0 +1,47 @@
+diagnostics:
+statements:
+L3 TEXT	·Countdown(SB), NOSPLIT, $0-8
+  operand 0: example.com/snippet.Countdown(SB)
+  operand 1: 4
+  operand 2: $0-8
+L4 	MOVQ	count+0(FP), CX
+  operand 0: count(FP)
+  operand 1: CX
+L5 	TESTQ	CX, CX
+  operand 0: CX
+  operand 1: CX
+L6 	JE	done
+  operand 0: 0
+L7 	PCALIGN	$16
+  operand 0: $16
+L8 loop:
+L9 	DECQ	CX
+  operand 0: CX
+L10 	JNE	loop
+  operand 0: 0
+L11 done:
+L12 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Countdown" "(" "SB" ")" "," "4" "," "$" "0" "-" "8"
+L4 "MOVQ" "count" "+" "0" "(" "FP" ")" "," "CX"
+L5 "TESTQ" "CX" "," "CX"
+L6 "JE" "done"
+L7 "PCALIGN" "$" "16"
+L8 "loop" ":"
+L9 "DECQ" "CX"
+L10 "JNE" "loop"
+L11 "done" ":"
+L12 "RET"

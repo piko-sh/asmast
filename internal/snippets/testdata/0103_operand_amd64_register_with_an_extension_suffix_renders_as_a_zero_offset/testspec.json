@@ -1,0 +1,5 @@
+{
+	"description": "A register with an extension suffix renders as a zero offset on amd64.",
+	"goarch": "amd64",
+	"origin": "differential fuzzer, amd64 seed 174076"
+}

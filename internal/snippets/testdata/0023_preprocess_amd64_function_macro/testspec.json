@@ -1,0 +1,5 @@
+{
+	"description": "A macro substitutes its register argument into both operands.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

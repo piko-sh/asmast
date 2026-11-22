@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	PMXVI16GER2S	[V5,CR0EQ]
+  operand 0: ?
+tokens:
+L1 "PMXVI16GER2S" "[" "V5" "," "CR0EQ" "]" ":" "A1" ":" "(" "CR1GT" "+" "CR6EQ" ")" ":" "CR3"
+L2 "RET"

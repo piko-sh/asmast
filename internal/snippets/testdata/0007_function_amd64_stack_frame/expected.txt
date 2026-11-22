@@ -1,0 +1,61 @@
+diagnostics:
+statements:
+L3 TEXT	·Double(SB), NOSPLIT, $16-16
+  operand 0: example.com/snippet.Double(SB)
+  operand 1: 4
+  operand 2: $16-16
+L4 	MOVQ	x+0(FP), AX
+  operand 0: x(FP)
+  operand 1: AX
+L5 	MOVQ	AX, 0(SP)
+  operand 0: AX
+  operand 1: (SP)
+L6 	CALL	double<>(SB)
+  operand 0: double<>(SB)
+L7 	MOVQ	8(SP), AX
+  operand 0: 8(SP)
+  operand 1: AX
+L8 	MOVQ	AX, ret+8(FP)
+  operand 0: AX
+  operand 1: ret+8(FP)
+L9 	RET
+L11 TEXT	double<>(SB), NOSPLIT, $0-16
+  operand 0: double<>(SB)
+  operand 1: 4
+  operand 2: $0-16
+L12 	MOVQ	x+0(FP), AX
+  operand 0: x(FP)
+  operand 1: AX
+L13 	ADDQ	AX, AX
+  operand 0: AX
+  operand 1: AX
+L14 	MOVQ	AX, ret+8(FP)
+  operand 0: AX
+  operand 1: ret+8(FP)
+L15 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Double" "(" "SB" ")" "," "4" "," "$" "16" "-" "16"
+L4 "MOVQ" "x" "+" "0" "(" "FP" ")" "," "AX"
+L5 "MOVQ" "AX" "," "0" "(" "SP" ")"
+L6 "CALL" "double" "<" ">" "(" "SB" ")"
+L7 "MOVQ" "8" "(" "SP" ")" "," "AX"
+L8 "MOVQ" "AX" "," "ret" "+" "8" "(" "FP" ")"
+L9 "RET"
+L11 "TEXT" "double" "<" ">" "(" "SB" ")" "," "4" "," "$" "0" "-" "16"
+L12 "MOVQ" "x" "+" "0" "(" "FP" ")" "," "AX"
+L13 "ADDQ" "AX" "," "AX"
+L14 "MOVQ" "AX" "," "ret" "+" "8" "(" "FP" ")"
+L15 "RET"

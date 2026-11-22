@@ -1,0 +1,5 @@
+{
+	"description": "An addition shifts the index left by two to compute a word address.",
+	"goarch": "arm",
+	"origin": "handwritten"
+}

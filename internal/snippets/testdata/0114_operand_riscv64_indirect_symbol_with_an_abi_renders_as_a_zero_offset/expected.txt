@@ -1,0 +1,9 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	VNCLIPWI	*·f<ABIInternal>(R1)
+  operand 0: *example.com/snippet.f(R1)
+L1 FT7:
+tokens:
+L1 "VNCLIPWI" "*" "·f" "<" "ABIInternal" ">" "(" "R1" ")" ":" "SIREG3" ":" "FT7" ":" "(" "T5" ")" "(" "X6" "*" "3" ")"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	TRUNCFV	$z<>(R1)
+  operand 0: $z(R1)
+tokens:
+L1 "TRUNCFV" "$" "z" "<" ">" "(" "R1" ")" ":" "$" "-" "0x8000008000000001" ":" "[" "M1" "," "F19" "]"
+L2 "RET"

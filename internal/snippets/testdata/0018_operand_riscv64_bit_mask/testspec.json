@@ -1,0 +1,5 @@
+{
+	"description": "A constant expression builds a mask for the low ten bits.",
+	"goarch": "riscv64",
+	"origin": "handwritten"
+}

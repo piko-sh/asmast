@@ -1,0 +1,31 @@
+diagnostics:
+statements:
+L3 TEXT	·Pattern(SB), NOSPLIT, $0-8
+  operand 0: example.com/snippet.Pattern(SB)
+  operand 1: 4
+  operand 2: $0-8
+L4 	MOVV	$0x123456789abcdef0, R1
+  operand 0: $1311768467463790320
+  operand 1: R1
+L5 	MOVV	R1, ret+0(FP)
+  operand 0: R1
+  operand 1: ret(FP)
+L6 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Pattern" "(" "SB" ")" "," "4" "," "$" "0" "-" "8"
+L4 "MOVV" "$" "0x123456789abcdef0" "," "R1"
+L5 "MOVV" "R1" "," "ret" "+" "0" "(" "FP" ")"
+L6 "RET"

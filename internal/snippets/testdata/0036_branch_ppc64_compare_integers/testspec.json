@@ -1,0 +1,5 @@
+{
+	"description": "A signed comparison selects the larger of two integers.",
+	"goarch": "ppc64",
+	"origin": "handwritten"
+}

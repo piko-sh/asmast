@@ -1,0 +1,5 @@
+{
+	"description": "A WORD directive emits the ARM64 NOP encoding.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

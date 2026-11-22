@@ -1,0 +1,52 @@
+diagnostics:
+statements:
+L3 TEXT	·Xor16(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.Xor16(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVD	dst+0(FP), R3
+  operand 0: dst(FP)
+  operand 1: R3
+L5 	MOVD	a+8(FP), R4
+  operand 0: a+8(FP)
+  operand 1: R4
+L6 	MOVD	b+16(FP), R5
+  operand 0: b+16(FP)
+  operand 1: R5
+L7 	LXVD2X	(R4), VS32
+  operand 0: (R4)
+  operand 1: VS32
+L8 	LXVD2X	(R5), VS33
+  operand 0: (R5)
+  operand 1: VS33
+L9 	XXLXOR	VS32, VS33, VS34
+  operand 0: VS32
+  operand 1: VS33
+  operand 2: VS34
+L10 	STXVD2X	VS34, (R3)
+  operand 0: VS34
+  operand 1: (R3)
+L11 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Xor16" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVD" "dst" "+" "0" "(" "FP" ")" "," "R3"
+L5 "MOVD" "a" "+" "8" "(" "FP" ")" "," "R4"
+L6 "MOVD" "b" "+" "16" "(" "FP" ")" "," "R5"
+L7 "LXVD2X" "(" "R4" ")" "," "VS32"
+L8 "LXVD2X" "(" "R5" ")" "," "VS33"
+L9 "XXLXOR" "VS32" "," "VS33" "," "VS34"
+L10 "STXVD2X" "VS34" "," "(" "R3" ")"
+L11 "RET"

@@ -1,0 +1,10 @@
+diagnostics:
+L2 error parse: invalid ':' in operand
+statements:
+L1 label1:
+L2 	FDIVD	R1.H8<<7
+  operand 0: R1.H8<<7
+tokens:
+L1 "label1" ":"
+L2 "FDIVD" "R1" "." "H8" "<<" "7" ":" "(" "ICV_AP0R3_EL1" ")" "(" "Z13" "<<" "8" ")" ":" "(" "0b101" "^" "9007199254740993" ")" "(" "AMEVCNTR112_EL0" ")" ":" "SP_EL1" "@>" "24"
+L3 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

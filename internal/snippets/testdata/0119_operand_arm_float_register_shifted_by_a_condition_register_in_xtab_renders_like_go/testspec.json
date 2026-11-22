@@ -1,0 +1,5 @@
+{
+	"description": "A float register shifted by a condition register in XTAB renders with the Go assembler's register numbers.",
+	"goarch": "arm",
+	"origin": "differential fuzzer, arm seed 1787"
+}

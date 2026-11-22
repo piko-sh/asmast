@@ -1,0 +1,5 @@
+{
+	"description": "A register list renders as a closing bracket on loong64.",
+	"goarch": "loong64",
+	"origin": "differential fuzzer, loong64 seed 1548"
+}

@@ -1,0 +1,5 @@
+{
+	"description": "An arm-style register list renders empty on 386, as the Go assembler prints it.",
+	"goarch": "386",
+	"origin": "differential fuzzer, 386 seed 195386"
+}

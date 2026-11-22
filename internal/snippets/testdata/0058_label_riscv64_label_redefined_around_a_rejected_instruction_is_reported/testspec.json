@@ -1,0 +1,5 @@
+{
+	"description": "A label defined a second time after an instruction the Go assembler rejects is still reported as multiply defined.",
+	"goarch": "riscv64",
+	"origin": "differential fuzzer, riscv64 seed 2266"
+}

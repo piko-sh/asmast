@@ -1,0 +1,51 @@
+diagnostics:
+statements:
+L3 TEXT	·Add4(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.Add4(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVQ	dst+0(FP), DI
+  operand 0: dst(FP)
+  operand 1: DI
+L5 	MOVQ	a+8(FP), SI
+  operand 0: a+8(FP)
+  operand 1: SI
+L6 	MOVQ	b+16(FP), DX
+  operand 0: b+16(FP)
+  operand 1: DX
+L7 	MOVOU	(SI), X0
+  operand 0: (SI)
+  operand 1: X0
+L8 	MOVOU	(DX), X1
+  operand 0: (DX)
+  operand 1: X1
+L9 	PADDL	X1, X0
+  operand 0: X1
+  operand 1: X0
+L10 	MOVOU	X0, (DI)
+  operand 0: X0
+  operand 1: (DI)
+L11 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Add4" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVQ" "dst" "+" "0" "(" "FP" ")" "," "DI"
+L5 "MOVQ" "a" "+" "8" "(" "FP" ")" "," "SI"
+L6 "MOVQ" "b" "+" "16" "(" "FP" ")" "," "DX"
+L7 "MOVOU" "(" "SI" ")" "," "X0"
+L8 "MOVOU" "(" "DX" ")" "," "X1"
+L9 "PADDL" "X1" "," "X0"
+L10 "MOVOU" "X0" "," "(" "DI" ")"
+L11 "RET"

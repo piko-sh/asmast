@@ -1,0 +1,36 @@
+diagnostics:
+statements:
+L5 TEXT	·Second(SB), NOSPLIT, $0-16
+  operand 0: example.com/snippet.Second(SB)
+  operand 1: 4
+  operand 2: $0-16
+L6 	MOVD	ptr+0(FP), R0
+  operand 0: ptr(FP)
+  operand 1: R0
+L7 	MOVD	SECOND(R0), R1
+  operand 0: 8(R0)
+  operand 1: R1
+L8 	MOVD	R1, ret+8(FP)
+  operand 0: R1
+  operand 1: ret+8(FP)
+L9 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "#"
+L5 "TEXT" "·Second" "(" "SB" ")" "," "4" "," "$" "0" "-" "16"
+L6 "MOVD" "ptr" "+" "0" "(" "FP" ")" "," "R0"
+L7 "MOVD" "8" "(" "R0" ")" "," "R1"
+L8 "MOVD" "R1" "," "ret" "+" "8" "(" "FP" ")"
+L9 "RET"

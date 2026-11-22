@@ -1,0 +1,5 @@
+{
+	"description": "A vector arrangement with a shift renders as a zero offset on mips64, as the Go assembler prints it.",
+	"goarch": "mips64",
+	"origin": "differential fuzzer, mips64 seed 123269"
+}

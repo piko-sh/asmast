@@ -1,0 +1,5 @@
+{
+	"description": "An indirect call uses a function address loaded into a register.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

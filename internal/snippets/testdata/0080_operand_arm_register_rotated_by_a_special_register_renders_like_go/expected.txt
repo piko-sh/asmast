@@ -1,0 +1,10 @@
+diagnostics:
+L1 error suffix: unrecognized condition code .".BCST"
+statements:
+L1 	ABSF.BCST	FPCR, C5@>FPSR
+  operand 0: FPCR
+  operand 1: R5@>R0
+L2 	RET
+tokens:
+L1 "ABSF" "." "BCST" "C5" "@>" "FPSR" ":" "FPCR"
+L2 "RET"

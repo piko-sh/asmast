@@ -1,0 +1,52 @@
+diagnostics:
+statements:
+L3 TEXT	·Add4(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.Add4(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVV	dst+0(FP), R4
+  operand 0: dst(FP)
+  operand 1: R4
+L5 	MOVV	a+8(FP), R5
+  operand 0: a+8(FP)
+  operand 1: R5
+L6 	MOVV	b+16(FP), R6
+  operand 0: b+16(FP)
+  operand 1: R6
+L7 	VMOVQ	(R5), V1
+  operand 0: (R5)
+  operand 1: V1
+L8 	VMOVQ	(R6), V2
+  operand 0: (R6)
+  operand 1: V2
+L9 	VADDW	V1, V2, V3
+  operand 0: V1
+  operand 1: V2
+  operand 2: V3
+L10 	VMOVQ	V3, (R4)
+  operand 0: V3
+  operand 1: (R4)
+L11 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Add4" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVV" "dst" "+" "0" "(" "FP" ")" "," "R4"
+L5 "MOVV" "a" "+" "8" "(" "FP" ")" "," "R5"
+L6 "MOVV" "b" "+" "16" "(" "FP" ")" "," "R6"
+L7 "VMOVQ" "(" "R5" ")" "," "V1"
+L8 "VMOVQ" "(" "R6" ")" "," "V2"
+L9 "VADDW" "V1" "," "V2" "," "V3"
+L10 "VMOVQ" "V3" "," "(" "R4" ")"
+L11 "RET"

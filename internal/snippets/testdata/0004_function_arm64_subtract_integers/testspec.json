@@ -1,0 +1,5 @@
+{
+	"description": "A three-register subtraction computes the difference between two arguments.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

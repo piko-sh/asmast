@@ -1,0 +1,17 @@
+diagnostics:
+L1 error parse: prefix $ not allowed for register: $A3
+L2 error resolve: undefined label z
+statements:
+L1 	CALL	$A3, VS22, z<>(SP)
+  operand 0: ?
+  operand 1: VS22
+  operand 2: z(SP)
+L2 TEXT	·f1(SB), NOSPLIT|NOFRAME, $0
+  operand 0: example.com/snippet.f1(SB)
+  operand 1: NOSPLIT(EOF)
+  operand 2: $0
+L3 	RET
+tokens:
+L1 "CALL" "$" "A3" "," "VS22" "," "z" "<" ">" "(" "SP" ")"
+L2 "TEXT" "·f1" "(" "SB" ")" "," "NOSPLIT" "|" "NOFRAME" "," "$" "0"
+L3 "RET"

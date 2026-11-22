@@ -1,0 +1,37 @@
+diagnostics:
+statements:
+L3 TEXT	·Dispatch(SB), NOSPLIT, $0-0
+  operand 0: example.com/snippet.Dispatch(SB)
+  operand 1: 4
+  operand 2: $0-0
+L4 	LEAQ	handler<>(SB), AX
+  operand 0: handler<>(SB)
+  operand 1: AX
+L5 	CALL	AX
+  operand 0: AX
+L6 	RET
+L8 TEXT	handler<>(SB), NOSPLIT, $0-0
+  operand 0: handler<>(SB)
+  operand 1: 4
+  operand 2: $0-0
+L9 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Dispatch" "(" "SB" ")" "," "4" "," "$" "0" "-" "0"
+L4 "LEAQ" "handler" "<" ">" "(" "SB" ")" "," "AX"
+L5 "CALL" "AX"
+L6 "RET"
+L8 "TEXT" "handler" "<" ">" "(" "SB" ")" "," "4" "," "$" "0" "-" "0"
+L9 "RET"

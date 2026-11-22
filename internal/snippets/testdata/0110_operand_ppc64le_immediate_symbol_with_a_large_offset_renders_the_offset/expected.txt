@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	VCMPGTSH	$·x+4611686293305295872(R1)
+  operand 0: $example.com/snippet.x+4611686293305295872(R1)
+L1 	VS48
+L2 	RET
+tokens:
+L1 "VCMPGTSH" "$" "·x" "+" "4611686293305295872" "(" "R1" ")" ":" "R" "(" "22" ")" ":" "VS48"
+L2 "RET"

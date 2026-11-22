@@ -1,0 +1,5 @@
+{
+	"description": "A register with an extension suffix renders as a zero offset on mipsle.",
+	"goarch": "mipsle",
+	"origin": "differential fuzzer, mipsle seed 157618"
+}

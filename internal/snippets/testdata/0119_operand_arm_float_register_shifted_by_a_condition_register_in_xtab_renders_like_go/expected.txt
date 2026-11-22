@@ -1,0 +1,14 @@
+diagnostics:
+L2 error pseudo: illegal or missing addressing mode for symbol RODATA
+statements:
+L1 	XTAB	$10, F6->C11, $(-1.7976931348623157e+308)
+  operand 0: $10
+  operand 1: R6->R11
+  operand 2: $(-1.7976931348623157e+308)
+L2 GLOBL	·table(SB), RODATA, $8
+  operand 0: example.com/snippet.table(SB)
+  operand 1: ?
+  operand 2: $8
+tokens:
+L1 "XTAB" "$" "10" "," "F6" "->" "C11" "," "$" "(" "-" "1.7976931348623157e+308" ")"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

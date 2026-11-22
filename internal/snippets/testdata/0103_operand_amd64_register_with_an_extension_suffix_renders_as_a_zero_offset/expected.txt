@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	SUBB	R1.SXTX
+  operand 0: R1(EOF)
+L1 	CL
+L2 	RET
+tokens:
+L1 "SUBB" "R1" "." "SXTX" ":" "TASK" ":" "CL"
+L2 "RET"

@@ -1,0 +1,63 @@
+diagnostics:
+statements:
+L3 TEXT	·FindZero(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.FindZero(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVQ	base+0(FP), SI
+  operand 0: base(FP)
+  operand 1: SI
+L5 	MOVQ	size+8(FP), CX
+  operand 0: size+8(FP)
+  operand 1: CX
+L6 	XORQ	AX, AX
+  operand 0: AX
+  operand 1: AX
+L7 loop:
+L8 	CMPQ	AX, CX
+  operand 0: AX
+  operand 1: CX
+L9 	JE	done
+  operand 0: 0
+L10 	CMPB	(SI)(AX*1), $0
+  operand 0: (SI)(AX*1)
+  operand 1: $0
+L11 	JE	done
+  operand 0: 0
+L12 	INCQ	AX
+  operand 0: AX
+L13 	JMP	loop
+  operand 0: 0
+L14 done:
+L15 	MOVQ	AX, ret+16(FP)
+  operand 0: AX
+  operand 1: ret+16(FP)
+L16 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·FindZero" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVQ" "base" "+" "0" "(" "FP" ")" "," "SI"
+L5 "MOVQ" "size" "+" "8" "(" "FP" ")" "," "CX"
+L6 "XORQ" "AX" "," "AX"
+L7 "loop" ":"
+L8 "CMPQ" "AX" "," "CX"
+L9 "JE" "done"
+L10 "CMPB" "(" "SI" ")" "(" "AX" "*" "1" ")" "," "$" "0"
+L11 "JE" "done"
+L12 "INCQ" "AX"
+L13 "JMP" "loop"
+L14 "done" ":"
+L15 "MOVQ" "AX" "," "ret" "+" "16" "(" "FP" ")"
+L16 "RET"

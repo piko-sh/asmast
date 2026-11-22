@@ -1,0 +1,2 @@
+	DIVHW FPCR, F13->C11, F2, C1>>0
+	RET

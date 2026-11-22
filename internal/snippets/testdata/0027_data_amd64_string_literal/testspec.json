@@ -1,0 +1,5 @@
+{
+	"description": "Two string literals initialise adjacent parts of a read-only byte array.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

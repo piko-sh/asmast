@@ -1,0 +1,39 @@
+diagnostics:
+statements:
+L3 TEXT	·LoadAt(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.LoadAt(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVD	base+0(FP), R3
+  operand 0: base(FP)
+  operand 1: R3
+L5 	MOVD	offset+8(FP), R4
+  operand 0: offset+8(FP)
+  operand 1: R4
+L6 	MOVD	(R3)(R4), R5
+  operand 0: (R3)(R4)
+  operand 1: R5
+L7 	MOVD	R5, ret+16(FP)
+  operand 0: R5
+  operand 1: ret+16(FP)
+L8 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·LoadAt" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVD" "base" "+" "0" "(" "FP" ")" "," "R3"
+L5 "MOVD" "offset" "+" "8" "(" "FP" ")" "," "R4"
+L6 "MOVD" "(" "R3" ")" "(" "R4" ")" "," "R5"
+L7 "MOVD" "R5" "," "ret" "+" "16" "(" "FP" ")"
+L8 "RET"

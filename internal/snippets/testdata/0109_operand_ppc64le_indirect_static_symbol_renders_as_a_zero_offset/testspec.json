@@ -1,0 +1,5 @@
+{
+	"description": "An indirect static symbol with a base register renders as a zero offset on ppc64le.",
+	"goarch": "ppc64le",
+	"origin": "differential fuzzer, ppc64le seed 3244"
+}

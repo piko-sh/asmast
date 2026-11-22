@@ -1,0 +1,50 @@
+diagnostics:
+statements:
+L3 TEXT	·Add8(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.Add8(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVQ	dst+0(FP), DI
+  operand 0: dst(FP)
+  operand 1: DI
+L5 	MOVQ	a+8(FP), SI
+  operand 0: a+8(FP)
+  operand 1: SI
+L6 	MOVQ	b+16(FP), DX
+  operand 0: b+16(FP)
+  operand 1: DX
+L7 	VMOVDQU	(SI), Y0
+  operand 0: (SI)
+  operand 1: Y0
+L8 	VPADDD	(DX), Y0, Y1
+  operand 0: (DX)
+  operand 1: Y0
+  operand 2: Y1
+L9 	VMOVDQU	Y1, (DI)
+  operand 0: Y1
+  operand 1: (DI)
+L10 	VZEROUPPER
+L11 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Add8" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVQ" "dst" "+" "0" "(" "FP" ")" "," "DI"
+L5 "MOVQ" "a" "+" "8" "(" "FP" ")" "," "SI"
+L6 "MOVQ" "b" "+" "16" "(" "FP" ")" "," "DX"
+L7 "VMOVDQU" "(" "SI" ")" "," "Y0"
+L8 "VPADDD" "(" "DX" ")" "," "Y0" "," "Y1"
+L9 "VMOVDQU" "Y1" "," "(" "DI" ")"
+L10 "VZEROUPPER"
+L11 "RET"

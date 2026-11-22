@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	VPERMIW	*runtime·y(PC)
+  operand 0: *0
+tokens:
+L1 "VPERMIW" "*" "runtime·y" "(" "PC" ")" ":" "FCSR21" ":" "$" "-" "26" ":" "[" "V1" "." "S4" "," "V2" "." "S4" "]"
+L2 "RET"

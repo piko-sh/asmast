@@ -1,0 +1,32 @@
+diagnostics:
+statements:
+L5 TEXT	·Clear(SB), NOSPLIT, $0-8
+  operand 0: example.com/snippet.Clear(SB)
+  operand 1: 4
+  operand 2: $0-8
+L6 	XORQ	CLEAR(AX), CLEAR(AX)
+  operand 0: AX
+  operand 1: AX
+L7 	MOVQ	AX, ret+0(FP)
+  operand 0: AX
+  operand 1: ret(FP)
+L8 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "#"
+L5 "TEXT" "·Clear" "(" "SB" ")" "," "4" "," "$" "0" "-" "8"
+L6 "XORQ" "AX" "," "AX"
+L7 "MOVQ" "AX" "," "ret" "+" "0" "(" "FP" ")"
+L8 "RET"

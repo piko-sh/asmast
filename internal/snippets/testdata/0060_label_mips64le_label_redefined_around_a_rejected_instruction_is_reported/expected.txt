@@ -1,0 +1,23 @@
+diagnostics:
+L2 error parse: unrecognized instruction "ZERO"
+L4 error pseudo: PCALIGN: expected immediate constant; found 9
+L5 error parse: expected '(', found Z
+L6 error resolve: label "label3" multiply defined
+statements:
+L1 label3:
+L2 	ZERO
+L3 label3:
+L4 	PCALIGN	9
+  operand 0: 9
+L5 	DSBH	.Z.SAE W4, PLDL1KEEP, (F13,M22)
+  operand 0: ?
+  operand 1: 0
+  operand 2: (F13)
+L6 	RET
+tokens:
+L1 "label3" ":"
+L2 "ZERO" "(" "FCR0" ")"
+L3 "label3" ":"
+L4 "PCALIGN" "9"
+L5 "DSBH" "." "Z" "." "SAE" "W4" "," "PLDL1KEEP" "," "(" "F13" "," "M22" ")"
+L6 "RET"

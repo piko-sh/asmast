@@ -1,0 +1,5 @@
+{
+	"description": "A TEXT frame size written without '$' is reported as not an immediate constant.",
+	"goarch": "mipsle",
+	"origin": "differential fuzzer, mipsle seed 5676535"
+}

@@ -1,0 +1,19 @@
+diagnostics:
+L2 error parse: (register,register) not supported on this architecture
+L4 error resolve: label "label3" multiply defined
+L5 error resolve: label "label3" multiply defined
+statements:
+L1 label3:
+L2 	MOVVL	FCR2, (M4,R0), (M27,M16)
+  operand 0: FCR2
+  operand 1: ?
+  operand 2: (M27)
+L3 label3:
+L4 	TEQ
+L5 	RET
+tokens:
+L1 "label3" ":"
+L2 "MOVVL" "FCR2" "," "(" "M4" "," "R0" ")" "," "(" "M27" "," "M16" ")"
+L3 "label3" ":"
+L4 "TEQ"
+L5 "RET"

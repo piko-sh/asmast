@@ -1,0 +1,5 @@
+{
+	"description": "A '.' followed by '#' after an instruction reports that '#' must be the first item on a line, and no instruction-suffix error.",
+	"goarch": "arm64",
+	"origin": "differential fuzzer, arm64 seed 149828"
+}

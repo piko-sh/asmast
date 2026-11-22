@@ -1,0 +1,5 @@
+{
+	"description": "A backward branch repeats the addition until the counter reaches zero.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

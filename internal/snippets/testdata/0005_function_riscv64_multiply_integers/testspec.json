@@ -1,0 +1,5 @@
+{
+	"description": "A multiplication writes the low 64 bits of the product to the result slot.",
+	"goarch": "riscv64",
+	"origin": "handwritten"
+}

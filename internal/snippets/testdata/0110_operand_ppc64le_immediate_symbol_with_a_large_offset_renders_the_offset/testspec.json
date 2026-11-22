@@ -1,0 +1,5 @@
+{
+	"description": "An immediate symbol address with a large offset and a base register renders as the offset alone.",
+	"goarch": "ppc64le",
+	"origin": "differential fuzzer, ppc64le seed 189155"
+}

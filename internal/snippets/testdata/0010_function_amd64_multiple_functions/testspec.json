@@ -1,0 +1,5 @@
+{
+	"description": "Two independent functions each use their own argument and result slots.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

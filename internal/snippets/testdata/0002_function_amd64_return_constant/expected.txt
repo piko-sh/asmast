@@ -1,0 +1,13 @@
+diagnostics:
+statements:
+L1 TEXT	·Answer(SB), $0-8
+  operand 0: example.com/snippet.Answer(SB)
+  operand 1: $0-8
+L2 	MOVQ	$42, ret+0(FP)
+  operand 0: $42
+  operand 1: ret(FP)
+L3 	RET
+tokens:
+L1 "TEXT" "·Answer" "(" "SB" ")" "," "$" "0" "-" "8"
+L2 "MOVQ" "$" "42" "," "ret" "+" "0" "(" "FP" ")"
+L3 "RET"

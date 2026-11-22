@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	TRUNCFV	[R0,R2-R4,g]
+  operand 0: ?
+tokens:
+L1 "TRUNCFV" "[" "R0" "," "R2" "-" "R4" "," "g" "]" ":" "$" "\"str7\"" ":" "(" "FCR2" "," "F" "(" "16" ")" ")"
+L2 "RET"

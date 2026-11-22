@@ -1,0 +1,2 @@
+	CBNZW
+GLOBL ·table(SB), RODATA, $8

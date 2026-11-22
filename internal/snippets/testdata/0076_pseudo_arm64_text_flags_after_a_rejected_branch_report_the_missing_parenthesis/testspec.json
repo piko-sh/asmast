@@ -1,0 +1,5 @@
+{
+	"description": "TEXT with NOSPLIT|NOFRAME after a branch the Go assembler rejects reports the same missing '(' it does.",
+	"goarch": "arm64",
+	"origin": "differential fuzzer, arm64 seed 2244305"
+}

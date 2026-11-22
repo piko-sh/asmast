@@ -1,0 +1,5 @@
+{
+	"description": "A register list holding a condition bit renders as a closing bracket on ppc64.",
+	"goarch": "ppc64",
+	"origin": "differential fuzzer, ppc64 seed 585"
+}

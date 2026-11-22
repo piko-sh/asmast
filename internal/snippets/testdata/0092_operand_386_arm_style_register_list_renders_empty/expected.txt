@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	KANDD	[R0,R2-R4,g]
+  operand 0: ?
+L1 	AX
+L2 	RET
+tokens:
+L1 "KANDD" "[" "R0" "," "R2" "-" "R4" "," "g" "]" ":" "Y18" ":" "AX"
+L2 "RET"

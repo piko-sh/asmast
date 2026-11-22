@@ -1,0 +1,5 @@
+{
+	"description": "A register element index renders as a zero offset on 386.",
+	"goarch": "386",
+	"origin": "differential fuzzer, 386 seed 3467"
+}

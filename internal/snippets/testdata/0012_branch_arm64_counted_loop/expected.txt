@@ -1,0 +1,55 @@
+diagnostics:
+statements:
+L3 TEXT	·SumTo(SB), NOSPLIT, $0-16
+  operand 0: example.com/snippet.SumTo(SB)
+  operand 1: 4
+  operand 2: $0-16
+L4 	MOVD	n+0(FP), R0
+  operand 0: n(FP)
+  operand 1: R0
+L5 	MOVD	$0, R1
+  operand 0: $0
+  operand 1: R1
+L6 	CBZ	R0, done
+  operand 0: R0
+  operand 1: 0
+L7 loop:
+L8 	ADD	R0, R1
+  operand 0: R0
+  operand 1: R1
+L9 	SUB	$1, R0
+  operand 0: $1
+  operand 1: R0
+L10 	CBNZ	R0, loop
+  operand 0: R0
+  operand 1: 0
+L11 done:
+L12 	MOVD	R1, ret+8(FP)
+  operand 0: R1
+  operand 1: ret+8(FP)
+L13 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·SumTo" "(" "SB" ")" "," "4" "," "$" "0" "-" "16"
+L4 "MOVD" "n" "+" "0" "(" "FP" ")" "," "R0"
+L5 "MOVD" "$" "0" "," "R1"
+L6 "CBZ" "R0" "," "done"
+L7 "loop" ":"
+L8 "ADD" "R0" "," "R1"
+L9 "SUB" "$" "1" "," "R0"
+L10 "CBNZ" "R0" "," "loop"
+L11 "done" ":"
+L12 "MOVD" "R1" "," "ret" "+" "8" "(" "FP" ")"
+L13 "RET"

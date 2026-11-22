@@ -1,0 +1,12 @@
+diagnostics:
+L3 error resolve: undefined label label2
+statements:
+L1 	CALL	label2
+  operand 0: 0
+L2 GLOBL	·table(SB), RODATA, $8
+  operand 0: example.com/snippet.table(SB)
+  operand 1: 0
+  operand 2: $8
+tokens:
+L1 "CALL" "label2"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

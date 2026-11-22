@@ -1,0 +1,20 @@
+diagnostics:
+L4 error resolve: label "label1" multiply defined
+L5 error resolve: label "label1" multiply defined
+L6 error resolve: label "label1" multiply defined
+statements:
+L1 label1:
+L2 	BDNZ
+L3 label1:
+L4 	VSRH
+L5 	PCDATA	$0b101, $90
+  operand 0: $5
+  operand 1: $90
+L6 	RET
+tokens:
+L1 "label1" ":"
+L2 "BDNZ"
+L3 "label1" ":"
+L4 "VSRH"
+L5 "PCDATA" "$" "0b101" "," "$" "90"
+L6 "RET"

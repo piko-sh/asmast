@@ -1,0 +1,16 @@
+diagnostics:
+L4 error parse: string constant must be an immediate
+L5 error resolve: label "label1" multiply defined
+statements:
+L1 label1:
+L2 	VLSEG8E32FFV
+L3 label1:
+L4 	FCVTLUS	-"s"%(,F29
+  operand 0: ?
+L5 	RET
+tokens:
+L1 "label1" ":"
+L2 "VLSEG8E32FFV"
+L3 "label1" ":"
+L4 "FCVTLUS" "-" "\"s\"" "%" "(" "," "F29"
+L5 "RET"

@@ -1,0 +1,5 @@
+{
+	"description": "A loop uses the active vector length to advance through two arrays of 32-bit integers.",
+	"goarch": "riscv64",
+	"origin": "handwritten"
+}

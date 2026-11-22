@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	VGFMB	Z3.D
+  operand 0: Z3(EOF)
+tokens:
+L1 "VGFMB" "Z3" "." "D" ":" "V29" ":" "$" "(" "9.007199254740994e+15" ")"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

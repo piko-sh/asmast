@@ -1,0 +1,5 @@
+{
+	"description": "A label defined twice ahead of PCDATA is reported as multiply defined on the same three lines as the Go assembler.",
+	"goarch": "ppc64",
+	"origin": "differential fuzzer, ppc64 seed 256005"
+}

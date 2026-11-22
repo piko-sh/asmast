@@ -1,0 +1,50 @@
+diagnostics:
+statements:
+L3 TEXT	·IsZero(SB), NOSPLIT, $0-16
+  operand 0: example.com/snippet.IsZero(SB)
+  operand 1: 4
+  operand 2: $0-16
+L4 	MOVD	x+0(FP), R0
+  operand 0: x(FP)
+  operand 1: R0
+L5 	Get	R0
+  operand 0: R0
+L6 	I64Eqz
+L7 	If
+L8 	MOVD	$1, R1
+  operand 0: $1
+  operand 1: R1
+L9 	Else
+L10 	MOVD	$0, R1
+  operand 0: $0
+  operand 1: R1
+L11 	End
+L12 	MOVD	R1, ret+8(FP)
+  operand 0: R1
+  operand 1: ret+8(FP)
+L13 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·IsZero" "(" "SB" ")" "," "4" "," "$" "0" "-" "16"
+L4 "MOVD" "x" "+" "0" "(" "FP" ")" "," "R0"
+L5 "Get" "R0"
+L6 "I64Eqz"
+L7 "If"
+L8 "MOVD" "$" "1" "," "R1"
+L9 "Else"
+L10 "MOVD" "$" "0" "," "R1"
+L11 "End"
+L12 "MOVD" "R1" "," "ret" "+" "8" "(" "FP" ")"
+L13 "RET"

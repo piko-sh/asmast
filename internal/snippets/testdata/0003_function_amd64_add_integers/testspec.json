@@ -1,0 +1,5 @@
+{
+	"description": "A leaf function adds two 64-bit arguments and stores the sum.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

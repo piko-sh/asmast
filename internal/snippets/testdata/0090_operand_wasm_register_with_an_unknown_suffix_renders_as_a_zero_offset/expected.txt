@@ -1,0 +1,11 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	I64Eq	P1.X
+  operand 0: P1(EOF)
+L1 PLDL1KEEP:
+L1 	F29
+L2 	RET
+tokens:
+L1 "I64Eq" "P1" "." "X" ":" "$" "F23" ":" "PLDL1KEEP" ":" "F29"
+L2 "RET"

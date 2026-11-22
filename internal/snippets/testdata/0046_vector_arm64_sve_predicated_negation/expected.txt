@@ -1,0 +1,55 @@
+diagnostics:
+statements:
+L3 TEXT	·NegateChunk(SB), NOSPLIT, $0-16
+  operand 0: example.com/snippet.NegateChunk(SB)
+  operand 1: 4
+  operand 2: $0-16
+L4 	MOVD	base+0(FP), R0
+  operand 0: base(FP)
+  operand 1: R0
+L5 	MOVD	count+8(FP), R1
+  operand 0: count+8(FP)
+  operand 1: R1
+L6 	MOVD	$0, R2
+  operand 0: $0
+  operand 1: R2
+L7 	PWHILELO	R1, R2, P0.S
+  operand 0: R1
+  operand 1: R2
+  operand 2: P0.S
+L8 	ZLD1W	(R2<<2)(R0), P0.Z, [Z0.S]
+  operand 0: (R2<<2)(R0)
+  operand 1: P0.Z
+  operand 2: [Z0.S]
+L9 	ZNEG	Z0.S, P0.M, Z0.S
+  operand 0: Z0.S
+  operand 1: P0.M
+  operand 2: Z0.S
+L10 	ZST1W	[Z0.S], P0, (R2<<2)(R0)
+  operand 0: [Z0.S]
+  operand 1: P0
+  operand 2: (R2<<2)(R0)
+L11 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·NegateChunk" "(" "SB" ")" "," "4" "," "$" "0" "-" "16"
+L4 "MOVD" "base" "+" "0" "(" "FP" ")" "," "R0"
+L5 "MOVD" "count" "+" "8" "(" "FP" ")" "," "R1"
+L6 "MOVD" "$" "0" "," "R2"
+L7 "PWHILELO" "R1" "," "R2" "," "P0" "." "S"
+L8 "ZLD1W" "(" "R2" "<<" "2" ")" "(" "R0" ")" "," "P0" "." "Z" "," "[" "Z0" "." "S" "]"
+L9 "ZNEG" "Z0" "." "S" "," "P0" "." "M" "," "Z0" "." "S"
+L10 "ZST1W" "[" "Z0" "." "S" "]" "," "P0" "," "(" "R2" "<<" "2" ")" "(" "R0" ")"
+L11 "RET"

@@ -1,0 +1,5 @@
+{
+	"description": "DATA initialises a read-only integer that a function loads by name.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

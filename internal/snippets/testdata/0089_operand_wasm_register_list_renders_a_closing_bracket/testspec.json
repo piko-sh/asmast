@@ -1,0 +1,5 @@
+{
+	"description": "A register list renders as the closing bracket the Go assembler prints on wasm.",
+	"goarch": "wasm",
+	"origin": "differential fuzzer, wasm seed 93912"
+}

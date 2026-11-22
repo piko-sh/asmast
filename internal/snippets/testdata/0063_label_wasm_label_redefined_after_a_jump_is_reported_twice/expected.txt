@@ -1,0 +1,20 @@
+diagnostics:
+L4 error pseudo: expect two operands for DATA
+L6 error resolve: label "label1" multiply defined
+L7 error resolve: label "label1" multiply defined
+statements:
+L1 label1:
+L2 	End
+L3 label1:
+L4 	DATA
+L5 label2:
+L6 	Loop
+L7 	RET
+tokens:
+L1 "label1" ":"
+L2 "End"
+L3 "label1" ":"
+L4 "DATA" "[" "<<" "\"s\""
+L5 "label2" ":"
+L6 "Loop"
+L7 "RET"

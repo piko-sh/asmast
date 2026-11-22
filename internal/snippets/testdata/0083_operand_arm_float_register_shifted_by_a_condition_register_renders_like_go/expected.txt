@@ -1,0 +1,11 @@
+diagnostics:
+statements:
+L1 	DIVHW	FPCR, F13->C11, F2, C1>>0
+  operand 0: FPCR
+  operand 1: R13->R11
+  operand 2: F2
+  operand 3: R1>>0
+L2 	RET
+tokens:
+L1 "DIVHW" "FPCR" "," "F13" "->" "C11" "," "F2" "," "C1" ">>" "0"
+L2 "RET"

@@ -1,0 +1,3 @@
+label3:
+	VLSEG4E16V [R0,R2-R4,g]:TP:X5->29
+GLOBL ·table(SB), RODATA, $8

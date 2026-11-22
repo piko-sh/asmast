@@ -1,0 +1,2 @@
+	BGTZ V7
+GLOBL ·table(SB), RODATA, $8

@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	MULV	[M29,R(12)]
+  operand 0: ?
+L1 	·v∕w
+L2 	RET
+tokens:
+L1 "MULV" "[" "M29" "," "R" "(" "12" ")" "]" ":" "X2" "." "B" "<<" "6" ":" "·v∕w" "(" "FP" ")"
+L2 "RET"

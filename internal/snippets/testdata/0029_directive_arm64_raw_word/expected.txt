@@ -1,0 +1,26 @@
+diagnostics:
+statements:
+L3 TEXT	·Nop(SB), NOSPLIT, $0-0
+  operand 0: example.com/snippet.Nop(SB)
+  operand 1: 4
+  operand 2: $0-0
+L4 	WORD	$0xd503201f
+  operand 0: $3573751839
+L5 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Nop" "(" "SB" ")" "," "4" "," "$" "0" "-" "0"
+L4 "WORD" "$" "0xd503201f"
+L5 "RET"

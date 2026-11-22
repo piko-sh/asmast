@@ -1,0 +1,5 @@
+{
+	"description": "NEON adds four pairs of 32-bit lanes and stores the result.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

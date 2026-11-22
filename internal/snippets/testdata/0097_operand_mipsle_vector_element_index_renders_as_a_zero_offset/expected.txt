@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	MUL	V1.W8[18]
+  operand 0: V1(18)
+tokens:
+L1 "MUL" "V1" "." "W8" "[" "18" "]" ":" "R" "(" "0" ")" ":" "*" "x" "<" ">" "(" "SB" ")"
+L2 "GLOBL" "·table" "(" "SB" ")" "," "RODATA" "," "$" "8"

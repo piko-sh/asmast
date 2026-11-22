@@ -1,0 +1,98 @@
+diagnostics:
+statements:
+L3 TEXT	·AddWords(SB), NOSPLIT, $0-32
+  operand 0: example.com/snippet.AddWords(SB)
+  operand 1: 4
+  operand 2: $0-32
+L4 	MOV	dst+0(FP), X10
+  operand 0: dst(FP)
+  operand 1: X10
+L5 	MOV	a+8(FP), X11
+  operand 0: a+8(FP)
+  operand 1: X11
+L6 	MOV	b+16(FP), X12
+  operand 0: b+16(FP)
+  operand 1: X12
+L7 	MOV	n+24(FP), X13
+  operand 0: n+24(FP)
+  operand 1: X13
+L8 	BEQZ	X13, done
+  operand 0: X13
+  operand 1: 0
+L9 loop:
+L10 	VSETVLI	X13, E32, M1, TA, MA, X14
+  operand 0: X13
+  operand 1: E32
+  operand 2: M1
+  operand 3: TA
+  operand 4: MA
+  operand 5: X14
+L11 	VLE32V	(X11), V1
+  operand 0: (X11)
+  operand 1: V1
+L12 	VLE32V	(X12), V2
+  operand 0: (X12)
+  operand 1: V2
+L13 	VADDVV	V1, V2, V3
+  operand 0: V1
+  operand 1: V2
+  operand 2: V3
+L14 	VSE32V	V3, (X10)
+  operand 0: V3
+  operand 1: (X10)
+L15 	SUB	X14, X13, X13
+  operand 0: X14
+  operand 1: X13
+  operand 2: X13
+L16 	SLLI	$2, X14, X15
+  operand 0: $2
+  operand 1: X14
+  operand 2: X15
+L17 	ADD	X15, X10
+  operand 0: X15
+  operand 1: X10
+L18 	ADD	X15, X11
+  operand 0: X15
+  operand 1: X11
+L19 	ADD	X15, X12
+  operand 0: X15
+  operand 1: X12
+L20 	BNEZ	X13, loop
+  operand 0: X13
+  operand 1: 0
+L21 done:
+L22 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·AddWords" "(" "SB" ")" "," "4" "," "$" "0" "-" "32"
+L4 "MOV" "dst" "+" "0" "(" "FP" ")" "," "X10"
+L5 "MOV" "a" "+" "8" "(" "FP" ")" "," "X11"
+L6 "MOV" "b" "+" "16" "(" "FP" ")" "," "X12"
+L7 "MOV" "n" "+" "24" "(" "FP" ")" "," "X13"
+L8 "BEQZ" "X13" "," "done"
+L9 "loop" ":"
+L10 "VSETVLI" "X13" "," "E32" "," "M1" "," "TA" "," "MA" "," "X14"
+L11 "VLE32V" "(" "X11" ")" "," "V1"
+L12 "VLE32V" "(" "X12" ")" "," "V2"
+L13 "VADDVV" "V1" "," "V2" "," "V3"
+L14 "VSE32V" "V3" "," "(" "X10" ")"
+L15 "SUB" "X14" "," "X13" "," "X13"
+L16 "SLLI" "$" "2" "," "X14" "," "X15"
+L17 "ADD" "X15" "," "X10"
+L18 "ADD" "X15" "," "X11"
+L19 "ADD" "X15" "," "X12"
+L20 "BNEZ" "X13" "," "loop"
+L21 "done" ":"
+L22 "RET"

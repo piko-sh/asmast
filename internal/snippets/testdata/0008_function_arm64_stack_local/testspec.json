@@ -1,0 +1,5 @@
+{
+	"description": "A named local uses a negative offset from the virtual stack pointer.",
+	"goarch": "arm64",
+	"origin": "handwritten"
+}

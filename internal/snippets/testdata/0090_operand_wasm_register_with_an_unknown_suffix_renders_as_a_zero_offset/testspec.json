@@ -1,0 +1,5 @@
+{
+	"description": "A register with an unknown suffix renders as a zero offset on wasm.",
+	"goarch": "wasm",
+	"origin": "differential fuzzer, wasm seed 69616"
+}

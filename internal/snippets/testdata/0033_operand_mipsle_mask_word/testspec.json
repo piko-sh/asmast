@@ -1,0 +1,5 @@
+{
+	"description": "An immediate mask keeps the low 16 bits of a word.",
+	"goarch": "mipsle",
+	"origin": "handwritten"
+}

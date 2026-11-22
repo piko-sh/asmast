@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	MOVF	$runtime·y+'a'(R1)
+  operand 0: $runtime.y+97(R1)
+tokens:
+L1 "MOVF" "$" "runtime·y" "+" "'a'" "(" "R1" ")" ":" "*" "runtime·y" "+" "1152921573326323713" "(" "FP" ")" ":" "$" "-" "0x8000008000000001" ":" "X2" "." "D"
+L2 "RET"

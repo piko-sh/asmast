@@ -1,0 +1,12 @@
+diagnostics:
+L2 error parse: invalid ':' in operand
+statements:
+L1 label3:
+L2 	JAL	X2.D[17]
+  operand 0: X2(17)
+L2 	FCR23
+L3 	RET
+tokens:
+L1 "label3" ":"
+L2 "JAL" "X2" "." "D" "[" "17" "]" ":" "$" "0x8000000000000000" ":" "FCR23"
+L3 "RET"

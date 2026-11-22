@@ -1,0 +1,5 @@
+label1:
+	LOOPNE TR2
+label1:
+	PACKUSDW
+	RET

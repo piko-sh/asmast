@@ -1,0 +1,8 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	VSADDBU	[FCC9,R30]
+  operand 0: ?
+tokens:
+L1 "VSADDBU" "[" "FCC9" "," "R30" "]" ":" "V13" ":" "$" "0xffffffffffffffff" ":" "z" "<" ">" "+" "0b101" "(" "PC" ")"
+L2 "RET"

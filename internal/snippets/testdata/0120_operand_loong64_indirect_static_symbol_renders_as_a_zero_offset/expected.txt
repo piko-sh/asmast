@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	XVSLLW	*x<>(R1)
+  operand 0: *x(R1)
+L1 	Z3
+L2 	RET
+tokens:
+L1 "XVSLLW" "*" "x" "<" ">" "(" "R1" ")" ":" "$" "0x7fffffffffffffff" ":" "Z3" "." "S" "[" "17" "]"
+L2 "RET"

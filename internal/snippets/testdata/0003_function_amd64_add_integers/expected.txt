@@ -1,0 +1,35 @@
+diagnostics:
+statements:
+L3 TEXT	·Add(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.Add(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVQ	a+0(FP), AX
+  operand 0: a(FP)
+  operand 1: AX
+L5 	ADDQ	b+8(FP), AX
+  operand 0: b+8(FP)
+  operand 1: AX
+L6 	MOVQ	AX, ret+16(FP)
+  operand 0: AX
+  operand 1: ret+16(FP)
+L7 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Add" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVQ" "a" "+" "0" "(" "FP" ")" "," "AX"
+L5 "ADDQ" "b" "+" "8" "(" "FP" ")" "," "AX"
+L6 "MOVQ" "AX" "," "ret" "+" "16" "(" "FP" ")"
+L7 "RET"

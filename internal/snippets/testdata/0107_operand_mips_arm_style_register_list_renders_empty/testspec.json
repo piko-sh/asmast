@@ -1,0 +1,5 @@
+{
+	"description": "An arm-style register list renders empty on mips.",
+	"goarch": "mips",
+	"origin": "differential fuzzer, mips seed 2550"
+}

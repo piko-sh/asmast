@@ -1,0 +1,5 @@
+{
+	"description": "A rotated numbered vector register renders as the Go assembler prints it.",
+	"goarch": "arm64",
+	"origin": "differential fuzzer, arm64 seed 2487"
+}

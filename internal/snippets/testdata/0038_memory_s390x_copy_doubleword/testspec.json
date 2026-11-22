@@ -1,0 +1,5 @@
+{
+	"description": "A register carries a doubleword from the source address to the destination.",
+	"goarch": "s390x",
+	"origin": "handwritten"
+}

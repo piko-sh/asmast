@@ -1,0 +1,40 @@
+diagnostics:
+statements:
+L3 DATA	·limit+0(SB)/8, $1024
+  operand 0: example.com/snippet.limit(SB)/8
+  operand 1: $1024
+L4 GLOBL	·limit(SB), RODATA|NOPTR, $8
+  operand 0: example.com/snippet.limit(SB)
+  operand 1: 24
+  operand 2: $8
+L6 TEXT	·Limit(SB), NOSPLIT, $0-8
+  operand 0: example.com/snippet.Limit(SB)
+  operand 1: 4
+  operand 2: $0-8
+L7 	MOVQ	·limit(SB), AX
+  operand 0: example.com/snippet.limit(SB)
+  operand 1: AX
+L8 	MOVQ	AX, ret+0(FP)
+  operand 0: AX
+  operand 1: ret(FP)
+L9 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "DATA" "·limit" "+" "0" "(" "SB" ")" "/" "8" "," "$" "1024"
+L4 "GLOBL" "·limit" "(" "SB" ")" "," "8" "|" "16" "," "$" "8"
+L6 "TEXT" "·Limit" "(" "SB" ")" "," "4" "," "$" "0" "-" "8"
+L7 "MOVQ" "·limit" "(" "SB" ")" "," "AX"
+L8 "MOVQ" "AX" "," "ret" "+" "0" "(" "FP" ")"
+L9 "RET"

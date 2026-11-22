@@ -1,0 +1,10 @@
+diagnostics:
+L1 error parse: invalid ':' in operand
+statements:
+L1 	VPKSG	[Z10-Z13]
+  operand 0: ?
+L1 	V31
+L2 	RET
+tokens:
+L1 "VPKSG" "[" "Z10" "-" "Z13" "]" ":" "[" "V3" "," "F12" "]" ":" "V31"
+L2 "RET"

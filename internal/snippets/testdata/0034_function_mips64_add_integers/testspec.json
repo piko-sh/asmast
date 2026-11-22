@@ -1,0 +1,5 @@
+{
+	"description": "An unsigned doubleword addition combines two 64-bit integers.",
+	"goarch": "mips64",
+	"origin": "handwritten"
+}

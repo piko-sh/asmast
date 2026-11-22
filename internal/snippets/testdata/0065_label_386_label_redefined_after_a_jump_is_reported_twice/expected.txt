@@ -1,0 +1,19 @@
+diagnostics:
+L2 error parse: expected ')', found <<
+L4 error resolve: label "label1" multiply defined
+L5 error resolve: label "label1" multiply defined
+statements:
+L1 label1:
+L2 	VPMINUW	(Y19)(Z8<<0), X19
+  operand 0: ?
+  operand 1: X19
+L3 label1:
+L4 	LOOP	undefined1
+  operand 0: 0
+L5 	RET
+tokens:
+L1 "label1" ":"
+L2 "VPMINUW" "(" "Y19" ")" "(" "Z8" "<<" "0" ")" "," "X19"
+L3 "label1" ":"
+L4 "LOOP" "undefined1"
+L5 "RET"

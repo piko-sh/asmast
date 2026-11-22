@@ -1,0 +1,11 @@
+#include "textflag.h"
+
+TEXT ·Xor16(SB), NOSPLIT, $0-24
+	MOVD dst+0(FP), R3
+	MOVD a+8(FP), R4
+	MOVD b+16(FP), R5
+	LXVD2X (R4), VS32
+	LXVD2X (R5), VS33
+	XXLXOR VS32, VS33, VS34
+	STXVD2X VS34, (R3)
+	RET

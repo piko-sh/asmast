@@ -1,0 +1,5 @@
+{
+	"description": "A function returns the sum and difference in separate result slots.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

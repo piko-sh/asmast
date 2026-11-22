@@ -1,0 +1,5 @@
+{
+	"description": "A label redefined after a jump instruction is reported as multiply defined twice, as the Go assembler does.",
+	"goarch": "386",
+	"origin": "differential fuzzer, 386 seed 432"
+}

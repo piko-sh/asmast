@@ -1,0 +1,36 @@
+diagnostics:
+statements:
+L3 TEXT	·LowHalf(SB), NOSPLIT, $0-8
+  operand 0: example.com/snippet.LowHalf(SB)
+  operand 1: 4
+  operand 2: $0-8
+L4 	MOVW	x+0(FP), R1
+  operand 0: x(FP)
+  operand 1: R1
+L5 	AND	$65535, R1, R2
+  operand 0: $65535
+  operand 1: R1
+  operand 2: R2
+L6 	MOVW	R2, ret+4(FP)
+  operand 0: R2
+  operand 1: ret+4(FP)
+L7 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·LowHalf" "(" "SB" ")" "," "4" "," "$" "0" "-" "8"
+L4 "MOVW" "x" "+" "0" "(" "FP" ")" "," "R1"
+L5 "AND" "$" "65535" "," "R1" "," "R2"
+L6 "MOVW" "R2" "," "ret" "+" "4" "(" "FP" ")"
+L7 "RET"

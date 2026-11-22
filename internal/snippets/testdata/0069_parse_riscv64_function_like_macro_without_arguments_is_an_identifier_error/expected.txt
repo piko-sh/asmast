@@ -1,0 +1,10 @@
+diagnostics:
+L2 error parse: invalid ':' in operand
+L3 error parse: expected identifier, found "ZERO"
+statements:
+L2 	VREMUVV	$FT4
+  operand 0: F4
+tokens:
+L1 "#"
+L2 "VREMUVV" "$" "FT4" ":" "$" "V4" ":"
+L3 "ZERO" "RET"

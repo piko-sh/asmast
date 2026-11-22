@@ -1,0 +1,10 @@
+diagnostics:
+L2 error parse: invalid ':' in operand
+statements:
+L1 label0:
+L2 	SUBME	AX1.5"s".
+  operand 0: AX1(EOF)
+tokens:
+L1 "label0" ":"
+L2 "SUBME" "AX1" ".5" "\"s\"" "." ":" "PLDL1KEEP" ":" "$" "(" "0.1" ")" ":" "$" "\"str5\""
+L3 "RET"

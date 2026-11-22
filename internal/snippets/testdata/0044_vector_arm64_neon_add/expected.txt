@@ -1,0 +1,52 @@
+diagnostics:
+statements:
+L3 TEXT	·Add4(SB), NOSPLIT, $0-24
+  operand 0: example.com/snippet.Add4(SB)
+  operand 1: 4
+  operand 2: $0-24
+L4 	MOVD	dst+0(FP), R0
+  operand 0: dst(FP)
+  operand 1: R0
+L5 	MOVD	a+8(FP), R1
+  operand 0: a+8(FP)
+  operand 1: R1
+L6 	MOVD	b+16(FP), R2
+  operand 0: b+16(FP)
+  operand 1: R2
+L7 	VLD1	(R1), [V0.S4]
+  operand 0: (R1)
+  operand 1: [V0.S4]
+L8 	VLD1	(R2), [V1.S4]
+  operand 0: (R2)
+  operand 1: [V1.S4]
+L9 	VADD	V0.S4, V1.S4, V2.S4
+  operand 0: V0.S4
+  operand 1: V1.S4
+  operand 2: V2.S4
+L10 	VST1	[V2.S4], (R0)
+  operand 0: [V2.S4]
+  operand 1: (R0)
+L11 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Add4" "(" "SB" ")" "," "4" "," "$" "0" "-" "24"
+L4 "MOVD" "dst" "+" "0" "(" "FP" ")" "," "R0"
+L5 "MOVD" "a" "+" "8" "(" "FP" ")" "," "R1"
+L6 "MOVD" "b" "+" "16" "(" "FP" ")" "," "R2"
+L7 "VLD1" "(" "R1" ")" "," "[" "V0" "." "S4" "]"
+L8 "VLD1" "(" "R2" ")" "," "[" "V1" "." "S4" "]"
+L9 "VADD" "V0" "." "S4" "," "V1" "." "S4" "," "V2" "." "S4"
+L10 "VST1" "[" "V2" "." "S4" "]" "," "(" "R0" ")"
+L11 "RET"

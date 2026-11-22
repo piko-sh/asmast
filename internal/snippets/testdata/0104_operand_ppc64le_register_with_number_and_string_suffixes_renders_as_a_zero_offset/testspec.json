@@ -1,0 +1,5 @@
+{
+	"description": "A register followed by number and string suffixes renders as a zero offset on ppc64le.",
+	"goarch": "ppc64le",
+	"origin": "differential fuzzer, ppc64le seed 88802"
+}

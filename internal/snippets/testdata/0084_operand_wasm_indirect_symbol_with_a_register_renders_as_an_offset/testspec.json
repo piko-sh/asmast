@@ -1,0 +1,5 @@
+{
+	"description": "An indirect symbol with a base register renders as the plain offset the Go assembler prints on wasm.",
+	"goarch": "wasm",
+	"origin": "differential fuzzer, wasm seed 915"
+}

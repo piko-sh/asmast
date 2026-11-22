@@ -1,0 +1,31 @@
+diagnostics:
+statements:
+L3 TEXT	·Identity(SB), NOSPLIT|NOFRAME, $0-16
+  operand 0: example.com/snippet.Identity(SB)
+  operand 1: 516
+  operand 2: $0-16
+L4 	MOVQ	x+0(FP), AX
+  operand 0: x(FP)
+  operand 1: AX
+L5 	MOVQ	AX, ret+8(FP)
+  operand 0: AX
+  operand 1: ret+8(FP)
+L6 	RET
+tokens:
+L1 "#"
+L12 "#"
+L15 "#"
+L17 "#"
+L19 "#"
+L21 "#"
+L23 "#"
+L25 "#"
+L28 "#"
+L31 "#"
+L33 "#"
+L36 "#"
+L38 "#"
+L3 "TEXT" "·Identity" "(" "SB" ")" "," "4" "|" "512" "," "$" "0" "-" "16"
+L4 "MOVQ" "x" "+" "0" "(" "FP" ")" "," "AX"
+L5 "MOVQ" "AX" "," "ret" "+" "8" "(" "FP" ")"
+L6 "RET"

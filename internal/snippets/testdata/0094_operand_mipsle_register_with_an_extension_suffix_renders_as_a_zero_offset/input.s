@@ -1,0 +1,2 @@
+	MOVDV V31.SXTX:"s"/+:R5>>61
+	RET

@@ -1,0 +1,6 @@
+label3:
+	ZERO(FCR0)
+label3:
+	PCALIGN 9
+	DSBH.Z.SAE W4, PLDL1KEEP, (F13, M22)
+	RET

@@ -1,0 +1,5 @@
+{
+	"description": "The GOARCH_amd64 definition selects the eight-byte word size.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}

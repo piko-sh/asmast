@@ -1,0 +1,5 @@
+{
+	"description": "Memory indexed by an extended predicate register renders without the index, as the Go assembler prints it.",
+	"goarch": "arm64",
+	"origin": "differential fuzzer, arm64 seed 2925"
+}

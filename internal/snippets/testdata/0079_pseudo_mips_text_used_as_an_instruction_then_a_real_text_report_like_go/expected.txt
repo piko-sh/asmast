@@ -1,0 +1,29 @@
+diagnostics:
+L2 error parse: right shift of value with high bit set
+L3 error pseudo: TEXT example.com/snippet.x: frame size must be an immediate constant
+L6 error resolve: undefined label label2
+statements:
+L1 label2:
+L2 	LL	$"str0", $"str4", FCR1, $(-18014399583223809>>73)
+  operand 0: $"str0"
+  operand 1: $"str4"
+  operand 2: FCR1
+  operand 3: ?
+L3 	TEXT	$·x(SB)
+  operand 0: $example.com/snippet.x(SB)
+L4 	BGEZAL	label2
+  operand 0: 0
+L5 	RET
+L6 TEXT	·f1(SB), NOSPLIT, $-8
+  operand 0: example.com/snippet.f1(SB)
+  operand 1: 0
+  operand 2: $-8
+L7 	RET
+tokens:
+L1 "label2" ":"
+L2 "LL" "$" "\"str0\"" "," "$" "\"str4\"" "," "FCR1" "," "$" "(" "-" "18014399583223809" ">>" "73" ")"
+L3 "TEXT" "$" "·x" "(" "SB" ")" "," "$" "(" "-" "2.5" ")"
+L4 "BGEZAL" "label2"
+L5 "RET"
+L6 "TEXT" "·f1" "(" "SB" ")" "," "NOSPLIT" "," "$" "-" "8"
+L7 "RET"

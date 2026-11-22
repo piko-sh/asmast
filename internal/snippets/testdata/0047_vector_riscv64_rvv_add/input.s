@@ -1,0 +1,22 @@
+#include "textflag.h"
+
+TEXT ·AddWords(SB), NOSPLIT, $0-32
+	MOV dst+0(FP), X10
+	MOV a+8(FP), X11
+	MOV b+16(FP), X12
+	MOV n+24(FP), X13
+	BEQZ X13, done
+loop:
+	VSETVLI X13, E32, M1, TA, MA, X14
+	VLE32V (X11), V1
+	VLE32V (X12), V2
+	VADDVV V1, V2, V3
+	VSE32V V3, (X10)
+	SUB X14, X13, X13
+	SLLI $2, X14, X15
+	ADD X15, X10
+	ADD X15, X11
+	ADD X15, X12
+	BNEZ X13, loop
+done:
+	RET

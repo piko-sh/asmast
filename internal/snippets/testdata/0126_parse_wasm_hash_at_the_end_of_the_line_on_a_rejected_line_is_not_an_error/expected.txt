@@ -1,0 +1,5 @@
+diagnostics:
+L1 error parse: expected identifier, found "("
+statements:
+tokens:
+L1 "(" "@>" ")" "<<"

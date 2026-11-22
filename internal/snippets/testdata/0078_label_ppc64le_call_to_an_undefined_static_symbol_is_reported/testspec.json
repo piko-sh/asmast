@@ -1,0 +1,5 @@
+{
+	"description": "A CALL through a static symbol that is not a defined label is reported as an undefined label.",
+	"goarch": "ppc64le",
+	"origin": "differential fuzzer, ppc64le seed 596"
+}

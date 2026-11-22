@@ -1,0 +1,5 @@
+{
+	"description": "A direct call targets a second function in the same package.",
+	"goarch": "amd64",
+	"origin": "handwritten"
+}
